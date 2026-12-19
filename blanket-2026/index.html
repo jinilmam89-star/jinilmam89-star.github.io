@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>겨울 전기요·전기매트 3종 비교 — 5.5만·9.5만·15.9만 원, ㎡당 가격과 소비전력 (2026년 12월 기준)</title>
+<meta name="description" content="겨울철 탄소 전기요 3종(잠온 슈퍼싱글·한일의료기 더블·일신한일의료기 퀸 토퍼)을 ㎡당 가격, 소비전력, 월 전기료, 세탁·안전 기능으로 비교했습니다. 쿠팡 판매가 2026년 12월 확인." />
+<meta name="robots" content="index,follow" />
+<style>
+  :root{
+    --bg:#ffffff;--soft:#f7f8fa;--text:#16181d;--muted:#6b7280;--line:#e5e7eb;
+    --brand:#2563eb;--brand-soft:#eff6ff;--warn:#b45309;--warn-bg:#fffbeb;
+    --ok:#15803d;--ok-bg:#f0fdf4;--radius:14px;
+  }
+  *{box-sizing:border-box;-webkit-text-size-adjust:100%}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;font-size:17px;line-height:1.65;letter-spacing:-.01em}
+  a{color:var(--brand)}
+  .wrap{max-width:760px;margin:0 auto;padding:0 18px 56px}
+  /* 대가성 문구: 본문 첫 부분, 본문보다 눈에 띄게 */
+  .disclosure{position:sticky;top:0;z-index:20;background:var(--warn-bg);color:#7c2d12;border-bottom:1px solid #fde68a;font-size:13.5px;font-weight:600;padding:9px 18px;text-align:center}
+  header.hero{padding:26px 0 8px}
+  .kicker{display:inline-block;font-size:12.5px;font-weight:700;color:var(--brand);background:var(--brand-soft);padding:4px 10px;border-radius:999px;letter-spacing:0}
+  h1{font-size:1.55rem;line-height:1.32;margin:12px 0 8px;letter-spacing:-.03em}
+  .lead{margin:0;color:#374151;font-size:1rem}
+  .meta{margin-top:12px;color:var(--muted);font-size:13.5px}
+  nav.chips{display:flex;gap:8px;overflow-x:auto;padding:16px 0 6px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  nav.chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;border:1px solid var(--line);background:#fff;color:#374151;font:inherit;font-size:14.5px;font-weight:600;padding:9px 15px;border-radius:999px;min-height:42px;cursor:pointer}
+  .chip[aria-pressed="true"]{background:var(--text);color:#fff;border-color:var(--text)}
+  h2{font-size:1.12rem;margin:34px 0 6px;letter-spacing:-.02em}
+  h2 .num{color:var(--brand)}
+  .sub{color:var(--muted);font-size:14.5px;margin:0 0 14px}
+  .billbox{background:var(--soft);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;font-size:15px;margin-bottom:14px}
+  .card{border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:14px;background:#fff}
+  .card.pick{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+  .card .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+  .badge{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--soft);color:#374151;white-space:nowrap}
+  .badge.best{background:var(--brand);color:#fff}
+  .card h3{margin:0;font-size:1.02rem;line-height:1.4}
+  .price{font-size:1.22rem;font-weight:800;margin:10px 0 2px;letter-spacing:-.02em}
+  .price small{font-size:13px;font-weight:600;color:var(--muted);margin-left:6px}
+  dl.spec{display:grid;grid-template-columns:76px 1fr;gap:6px 10px;margin:12px 0 0;font-size:14.5px}
+  dl.spec dt{color:var(--muted);font-weight:600}
+  dl.spec dd{margin:0}
+  .pros{margin:12px 0 0;padding:0;list-style:none;font-size:14.5px}
+  .pros li{padding-left:20px;position:relative;margin-bottom:4px}
+  .pros li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
+  .cons{margin:8px 0 0;padding:0;list-style:none;font-size:14.5px;color:#4b5563}
+  .cons li{padding-left:20px;position:relative;margin-bottom:4px}
+  .cons li::before{content:"−";position:absolute;left:0;color:var(--muted);font-weight:800}
+  .cta{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:50px;margin-top:14px;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;font-size:16px;border-radius:11px}
+  .cta:active{transform:translateY(1px)}
+  .note{font-size:13px;color:var(--muted);margin-top:8px;text-align:center}
+  .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);-webkit-overflow-scrolling:touch}
+  table{border-collapse:collapse;width:100%;min-width:560px;font-size:14.5px}
+  th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  thead th{background:var(--soft);font-size:13px;position:sticky;top:0}
+  tbody th{font-weight:600;color:#374151;background:#fff;position:sticky;left:0;min-width:88px}
+  tr:last-child th,tr:last-child td{border-bottom:none}
+  .yes{color:var(--ok);font-weight:700}
+  .no{color:#b91c1c;font-weight:600}
+  .howto{background:var(--soft);border-radius:var(--radius);padding:16px 18px;font-size:15px}
+  .howto ol{margin:8px 0 0;padding-left:20px}
+  .howto li{margin-bottom:8px}
+  details{border-bottom:1px solid var(--line);padding:14px 0}
+  details summary{font-weight:700;cursor:pointer;list-style:none}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";float:right;color:var(--muted);font-weight:700}
+  details[open] summary::after{content:"–"}
+  details p{margin:10px 0 0;color:#374151;font-size:15px}
+  footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+  .footer-disclosure{background:var(--warn-bg);border:1px solid #fde68a;border-radius:10px;padding:11px 13px;color:#7c2d12;font-weight:600;font-size:13.5px;margin-bottom:14px}
+  .srcbox{margin-top:12px;font-size:12.5px;color:var(--muted)}
+  @media (min-width:640px){
+    h1{font-size:1.9rem}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  }
+  @media print{.disclosure{position:static}.cta{display:none}}
+</style>
+</head>
+<body>
+
+<div class="disclosure">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+
+<div class="wrap">
+  <header class="hero">
+    <span class="kicker">2026년 12월 기준 · 직접 비교</span>
+    <h1>전기요 3안 — 5.5만·9.5만·15.9만 원, ㎡당 가격은 2.8만·3.9만·5.3만 원</h1>
+    <p class="lead">크기가 다르면 총액 비교는 무의미합니다. 110×180 슈퍼싱글부터 150×200 퀸 토퍼까지 탄소 전기요 세 모델을
+      <strong>㎡당 가격</strong>, <strong>소비전력(월 전기료)</strong>, <strong>세탁·안전 기능</strong>으로 같은 기준에 놓았습니다.
+      결론부터: 가장 비싼 모델이 전기를 가장 많이 쓰지만, 하루 8시간 기준 <strong>한 달 전기료 차이는 1,920원</strong>뿐입니다.
+      고르는 기준은 전기료가 아니라 <strong>침대 크기와 소재·기능</strong>입니다.</p>
+    <p class="meta">가격은 2026-12-19 확인 기준(쿠팡 로켓배송 판매가)이며 색상 옵션·쿠폰·카드 할인에 따라 달라집니다. 실제 결제 전 가격을 다시 확인하세요.</p>
+  </header>
+
+  <nav class="chips" aria-label="사이즈 선택">
+    <button class="chip" data-filter="all" aria-pressed="true">전체 보기</button>
+    <button class="chip" data-filter="single" aria-pressed="false">1인용 슈퍼싱글</button>
+    <button class="chip" data-filter="double" aria-pressed="false">2인용 더블</button>
+    <button class="chip" data-filter="queen" aria-pressed="false">퀸 토퍼</button>
+  </nav>
+
+  <h2><span class="num">01</span> 먼저, ㎡당 가격과 월 전기료부터</h2>
+  <p class="sub">전기요는 사이즈(가로×세로)로 면적을 내 <strong>㎡당 가격</strong>으로 비교해야 합니다. 월 전기료는 정격 소비전력으로 하루 8시간·30일 쓴다고 가정해 <strong>200원/kWh</strong>로 계산했습니다. 주택용 저압 전력량요금 2단계(214.6원/kWh)를 감안한 값이며, 실제로는 설정 온도에 닿으면 발열이 줄어 표시보다 적게 나옵니다.</p>
+  <div class="billbox">
+    <b>㎡당 가격</b> — 55,330원 ÷ 1.98㎡ = <b>27,944원/㎡</b> · 94,800원 ÷ 2.43㎡ = <b>39,012원/㎡</b> · 159,000원 ÷ 3.0㎡ = <b>53,000원/㎡</b><br>
+    <b>월 전기료(하루 8시간)</b> — 160W <b>7,680원</b> · 170W <b>8,160원</b> · 200W <b>9,600원</b> (차이 1,920원)<br>
+    <b>시간당 전기료</b> — 160W 약 32원 · 170W 약 34원 · 200W 약 40원
+  </div>
+
+  <h2><span class="num">02</span> 세 가지 선택</h2>
+  <p class="sub">A·B·C 모두 탄소(카본) 발열선을 쓰는 전기요입니다. 크기가 A는 슈퍼싱글, B는 더블, C는 퀸 토퍼형으로 다릅니다.</p>
+
+  <article class="card" data-use="single">
+    <div class="top">
+      <h3>A안 — 5만 원대 · "혼자 자는 침대에 맞춘 슈퍼싱글"</h3>
+      <span class="badge">가성비</span>
+    </div>
+    <div class="price">55,330원 <small>잠온 탄소매트 EMF인증 · 110×180cm · 쿠팡 12/19 확인</small></div>
+    <dl class="spec">
+      <dt>모델명</dt><dd>27년형 잠온 탄소매트 EMF인증 카본 전기매트 · 슈퍼싱글 110×180cm (도브그레이)</dd>
+      <dt>면적·단가</dt><dd>1.98㎡ · 27,944원/㎡ — 세 모델 중 가장 저렴</dd>
+      <dt>소비전력</dt><dd>160W · 시간당 약 32원 · 월 7,680원(하루 8시간)</dd>
+      <dt>조절·타이머</dt><dd>1~9시간 예약 타이머 · 15시간 자동 전원 차단 · 취침·숙면 등 모드</dd>
+      <dt>세탁</dt><dd>세탁 가능(워셔블)</dd>
+      <dt>안전</dt><dd>EMF 인증 표기 · KC 안전인증 · 과열방지·온도센서·과전압방지·바이메탈</dd>
+      <dt>보증</dt><dd>2년 무상 A/S</dd>
+      <dt>평가</dt><dd>상품평 242개</dd>
+    </dl>
+    <ul class="pros">
+      <li>총액(55,330원)과 ㎡당 가격(2.8만 원/㎡) 모두 세 모델 중 가장 저렴</li>
+      <li>160W로 소비전력 최저 — 하루 8시간이면 월 7,680원</li>
+      <li>1~9시간 예약 타이머 + 15시간 자동 전원 차단으로 켜 둔 채 잠들어도 안심</li>
+      <li>세탁 가능 + 2년 무상 A/S, 미끄럼방지·3중 열선 표기</li>
+    </ul>
+    <ul class="cons">
+      <li>110×180cm 슈퍼싱글 1인용 — 2인 침대나 퀸 매트리스에는 작음(길이 180cm)</li>
+      <li>상품평 242개로 다른 두 모델보다 적어 실사용 후기가 상대적으로 얇음</li>
+      <li>제품명의 '전자파없는'은 판매자 표현 — EMF 인증은 모델 단위 시험·인증 표기로 확인 필요</li>
+    </ul>
+    <a class="cta" href="https://link.coupang.com/a/jA2iCKov3k" data-coupang="A안 잠온 탄소매트 EMF인증 슈퍼싱글" rel="nofollow sponsored" target="_blank">A안 쿠팡 판매가 확인 →</a>
+    <p class="note">구매 시 쿠팡파트너스 수수료를 받습니다.</p>
+  </article>
+
+  <article class="card pick" data-use="double">
+    <div class="top">
+      <h3>B안 — 9만 원대 · "둘이 쓰는 더블, ㎡당 3.9만 원"</h3>
+      <span class="badge best">균형 추천</span>
+    </div>
+    <div class="price">94,800원 <small>한일의료기 저전력 카본 전기요 · 135×180cm · 쿠팡 12/19 확인 (싱글 89,800원)</small></div>
+    <dl class="spec">
+      <dt>모델명</dt><dd>한일의료기 국내생산 저전력 전자파없는 카본 전기요 이중 프리미엄 탄소매트 · 더블 135×180cm (윈터블루)</dd>
+      <dt>면적·단가</dt><dd>2.43㎡ · 39,012원/㎡ (싱글 100×180cm 89,800원)</dd>
+      <dt>소비전력</dt><dd>170W · 시간당 약 34원 · 월 8,160원(하루 8시간) · 220V/60Hz</dd>
+      <dt>조절·타이머</dt><dd>온도조절 가능 · 타이머 있음</dd>
+      <dt>세탁</dt><dd>세탁 가능 · 접이식</dd>
+      <dt>안전·인증</dt><dd>KC 안전인증 HH071257-25036R-R-46A-HL-D205 · 국내생산((주)한일의료기)</dd>
+      <dt>출시</dt><dd>2025년 8월~ (모델명: 한일의료기 프리미엄 이중난연 탄소매트)</dd>
+      <dt>평가</dt><dd>상품평 392개 · 한 달간 100명 이상 구매</dd>
+    </dl>
+    <ul class="pros">
+      <li>2인용 더블(135×180)을 10만 원 아래로 — ㎡당 3.9만 원</li>
+      <li>170W로 A안과 소비전력 차이가 10W뿐 — 월 8,160원</li>
+      <li>국내생산·KC 안전인증·이중난연 구조 표기, 상품평 392개</li>
+      <li>세탁 가능·접이식·타이머까지 — 실사용 기능은 다 갖춤</li>
+    </ul>
+    <ul class="cons">
+      <li>제품명이 '전자파없는'이지만 별도 EMF 인증번호 표기는 상세페이지에서 확인해야 함</li>
+      <li>135×180cm는 퀸 침대(150cm)보다 폭이 15cm 좁음 — 침대 폭을 먼저 재야 함</li>
+      <li>옵션(싱글 89,800원)과 색상에 따라 가격이 달라짐</li>
+    </ul>
+    <a class="cta" href="https://link.coupang.com/a/jA2iCPEfx6" data-coupang="B안 한일의료기 저전력 카본 전기요 더블" rel="nofollow sponsored" target="_blank">B안 쿠팡 판매가 확인 →</a>
+    <p class="note">구매 시 쿠팡파트너스 수수료를 받습니다.</p>
+  </article>
+
+  <article class="card" data-use="queen">
+    <div class="top">
+      <h3>C안 — 15만 원대 · "퀸 토퍼, 쿠션감까지"</h3>
+      <span class="badge">프리미엄</span>
+    </div>
+    <div class="price">159,000원 <small>일신한일의료기 에어퀄팅 · 150×200cm · 쿠팡 12/19 확인 (12/16 139,000원 기록)</small></div>
+    <dl class="spec">
+      <dt>모델명</dt><dd>[27년 프리미엄] 일신한일의료기 전기매트 에어퀄팅 카본 전기요 워셔블 탄소매트 · 퀸 토퍼 150×200cm (HI-2025D · 노블베이지)</dd>
+      <dt>면적·단가</dt><dd>3.0㎡ · 53,000원/㎡ (슈퍼싱글 110×200cm 139,000원)</dd>
+      <dt>소비전력</dt><dd>200W · 시간당 약 40원 · 월 9,600원(하루 8시간)</dd>
+      <dt>조절·타이머</dt><dd>1~5단(25~55℃) · 수면 버튼 30℃ · 기본 15시간 자동 차단(3시간까지 조절)</dd>
+      <dt>세탁</dt><dd>워셔블(드럼세탁 가능) · 에어퀄팅 토퍼형</dd>
+      <dt>안전</dt><dd>EMF 인증 표기 · 자동 전원 차단 · 국내 제조((주)한일코퍼레이션)</dd>
+      <dt>평가</dt><dd>상품평 약 1,063개 · 평점 4.7</dd>
+    </dl>
+    <ul class="pros">
+      <li>퀸 150×200cm(3.0㎡)로 세 모델 중 가장 넓음 — 퀸 매트리스에 딱 맞음</li>
+      <li>에어퀄팅 토퍼형이라 전기요 하나로 매트리스 커버·패드를 겸함</li>
+      <li>1~5단(25~55℃) + 수면 버튼 30℃로 잘 때 온도를 따로 맞추기 쉬움</li>
+      <li>워셔블(드럼세탁) · EMF 인증 표기 · 상품평 1,000개 이상(4.7점)</li>
+    </ul>
+    <ul class="cons">
+      <li>가장 비쌈 — ㎡당 5.3만 원으로 A안의 약 1.9배</li>
+      <li>200W로 소비전력 최대 — 다만 월 9,600원으로 A안과 1,920원 차이</li>
+      <li>가격 변동이 큼 — 12/16에는 139,000원이었다가 12/19 159,000원</li>
+      <li>토퍼형은 보관 공간을 더 차지하고, 매트를 접거나 말아서 쓰면 안 됨(판매자 안내)</li>
+    </ul>
+    <a class="cta" href="https://link.coupang.com/a/jA2iELlOL6" data-coupang="C안 일신한일의료기 에어퀄팅 카본 전기요 퀸 토퍼" rel="nofollow sponsored" target="_blank">C안 쿠팡 판매가 확인 →</a>
+    <p class="note">구매 시 쿠팡파트너스 수수료를 받습니다.</p>
+  </article>
+
+  <h2><span class="num">03</span> 한 표로 비교</h2>
+  <p class="sub">스크롤해서 오른쪽으로 넘기면 전체가 보입니다. 수치는 쿠팡 상품정보고시·제조사 공개 사양 기준이며 실제와 다를 수 있습니다.</p>
+  <div class="tablewrap">
+    <table>
+      <caption style="position:absolute;left:-9999px">전기요 3종 비교표 (잠온 슈퍼싱글, 한일의료기 더블, 일신한일의료기 퀸 토퍼)</caption>
+      <thead>
+        <tr><th scope="col">항목</th><th scope="col">A안 잠온 슈퍼싱글</th><th scope="col">B안 한일의료기 더블</th><th scope="col">C안 일신한일의료기 퀸</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">가격(쿠팡)</th><td class="yes">55,330원</td><td>94,800원</td><td>159,000원</td></tr>
+        <tr><th scope="row">크기</th><td>110×180cm</td><td>135×180cm</td><td class="yes">150×200cm</td></tr>
+        <tr><th scope="row">면적</th><td>1.98㎡</td><td>2.43㎡</td><td class="yes">3.0㎡</td></tr>
+        <tr><th scope="row">㎡당 가격</th><td class="yes">27,944원</td><td>39,012원</td><td>53,000원</td></tr>
+        <tr><th scope="row">소비전력</th><td class="yes">160W</td><td>170W</td><td>200W</td></tr>
+        <tr><th scope="row">시간당 전기료</th><td class="yes">약 32원</td><td>약 34원</td><td>약 40원</td></tr>
+        <tr><th scope="row">월 예시(하루 8시간)</th><td class="yes">7,680원</td><td>8,160원</td><td>9,600원</td></tr>
+        <tr><th scope="row">온도·타이머</th><td>1~9시간 예약·15시간 자동 차단·모드</td><td>온도조절·타이머</td><td class="yes">1~5단 25~55℃·수면 30℃·15시간 차단</td></tr>
+        <tr><th scope="row">세탁</th><td>세탁 가능</td><td>세탁 가능</td><td class="yes">워셔블(드럼)</td></tr>
+        <tr><th scope="row">EMF 인증 표기</th><td class="yes">있음</td><td>제품명 '전자파없는' 표기</td><td class="yes">있음</td></tr>
+        <tr><th scope="row">인증·제조</th><td>KC 안전인증</td><td>KC·국내생산</td><td>국내 제조</td></tr>
+        <tr><th scope="row">상품평</th><td>242개</td><td>392개</td><td class="yes">약 1,063개(4.7)</td></tr>
+        <tr><th scope="row">이런 사람에게</th><td>1인 침대·최저가</td><td>2인 침대·국내생산</td><td>퀸·토퍼·쿠션감</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2><span class="num">04</span> 고르는 기준 (이 순서대로)</h2>
+  <div class="howto">
+    <ol>
+      <li><strong>총액이 아니라 ㎡당 가격으로 비교하세요.</strong> 55,330원 A안은 27,944원/㎡, 159,000원 C안은 53,000원/㎡입니다. 크기가 커진 만큼 가격이 오르므로, 침대에 필요한 면적을 먼저 정하고 ㎡당 단가를 비교해야 손해가 없습니다.</li>
+      <li><strong>침대 폭과 길이를 먼저 재세요.</strong> 매트리스 폭이 100~110cm면 슈퍼싱글(A), 135~140cm면 더블(B), 150cm면 퀸(C)입니다. 매트가 침대보다 크면 남는 부분을 접어 쓰면 안 된다고 판매자가 안내하므로, 재고 나서 사세요. A안은 길이 180cm라 200cm 침대에서는 아래쪽이 20cm 비어 보입니다.</li>
+      <li><strong>전기료는 세 모델 모두 월 1만 원 미만입니다.</strong> 하루 8시간 기준 7,680~9,600원, 가장 비싼 C안과 A안의 차이는 월 1,920원입니다. 전기료로 고민할 금액이 아니니 사이즈·세탁·타이머를 기준으로 고르세요. 누진 단계가 높은 집은 모두 조금씩 더 나옵니다.</li>
+      <li><strong>세탁은 '워셔블'이라는 말만 믿지 마세요.</strong> 조절기를 분리하고 표시된 코스로 세탁한 뒤 완전히 말려서 쓰는 게 기본입니다. 접거나 구긴 상태로 쓰지 말고, 무거운 물건을 올려 두지 마세요.</li>
+      <li><strong>안전은 자동 차단·과열방지부터 확인하세요.</strong> A안은 15시간 자동 차단+1~9시간 예약, C안은 기본 15시간 자동 차단에 3시간까지 조절이 됩니다. 'EMF 인증'은 모델 단위 시험·인증 표기이고, '전자파없는'은 판매자 문구입니다 — 인증서의 모델명이 사려는 모델과 같은지 확인하세요.</li>
+      <li><strong>가격은 결제 직전에 다시 확인하세요.</strong> C안은 12/16 139,000원에서 12/19 159,000원으로 올랐고, B안은 싱글이 89,800원 · 더블이 94,800원입니다. 쿠폰·카드 할인도 자주 바뀝니다.</li>
+    </ol>
+  </div>
+
+  <h2><span class="num">05</span> 자주 묻는 질문</h2>
+  <details open>
+    <summary>전기요 한 달 전기료가 정말 1만 원도 안 되나요?</summary>
+    <p>정격 소비전력(160~200W)을 하루 8시간, 30일(240시간) 껐다 켠다고 가정한 계산입니다. 160W는 38.4kWh, 170W는 40.8kWh, 200W는 48kWh로 200원/kWh 기준 7,680~9,600원입니다. 실제로는 설정 온도에 닿으면 발열이 줄어들어 이보다 적게 나오는 경우가 많고, 누진 단계가 높은 집은 조금 더 나옵니다.</p>
+  </details>
+  <details>
+    <summary>㎡당 가격이 왜 1.9배까지 차이 나나요?</summary>
+    <p>A안(2.8만 원/㎡)은 얇은 카본매트, C안(5.3만 원/㎡)은 에어퀄팅 토퍼형에 1~5단 온도조절·수면 버튼·드럼세탁까지 들어갑니다. B안(3.9만 원/㎡)은 그 중간입니다. 기능이 많을수록 단가가 올라가는 구조라, 쓰지 않을 기능에는 돈을 내지 않는 게 맞습니다.</p>
+  </details>
+  <details>
+    <summary>110×180cm 슈퍼싱글은 성인 한 명에게 충분한가요?</summary>
+    <p>폭은 싱글 침대(100~110cm)와 맞지만 길이가 180cm라 200cm 침대에서는 발치 쪽이 20cm 짧습니다. 키가 크거나 매트리스 위에 딱 맞게 깔고 싶으면 200cm 길이의 C안(슈퍼싱글 110×200cm 139,000원 옵션)을 보거나, 매트리스를 직접 재서 고르세요.</p>
+  </details>
+  <details>
+    <summary>'전자파없는' 전기요는 정말 전자파가 0인가요?</summary>
+    <p>아닙니다. EMF 인증(전자기장환경인증)은 기준치 이내라는 뜻이지 전자파가 전혀 없다는 뜻이 아닙니다. 인증은 모델 단위로 주어지므로 인증서의 모델명이 구매하려는 모델과 같은지 확인하세요. 전원 플러그 방향 안내나 전자파 측정 표시등이 있는 제품도 있습니다.</p>
+  </details>
+  <details>
+    <summary>워셔블 전기요는 세탁기에 세탁해도 되나요?</summary>
+    <p>제품마다 다릅니다. C안은 드럼세탁 가능으로 표기돼 있고, A·B안도 세탁 가능으로 표기돼 있습니다. 공통으로 조절기(전원부)는 분리하고, 제조사가 표시한 세탁 코스·온도만 따르며, 완전히 마른 뒤에 사용해야 합니다. 접거나 구긴 상태로 쓰지 않는 것도 기본입니다.</p>
+  </details>
+  <details>
+    <summary>'일신한일의료기'와 '한일의료기'는 같은 회사인가요?</summary>
+    <p>아닙니다. 상품정보고시 기준으로 B안의 제조자는 (주)한일의료기, C안의 제조자는 (주)한일코퍼레이션으로 서로 다른 회사입니다. 상품 이름에 '한일'이 들어가도 회사마다 제품·보증 조건이 다르니, 받은 뒤 라벨의 제조자와 모델명을 확인하세요.</p>
+  </details>
+
+  <footer>
+    <div class="footer-disclosure">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+    <p>가격·스펙은 2026-12-19 확인 기준(쿠팡 로켓배송 판매가)이며, 판매처 사정에 따라 달라질 수 있습니다. 본 페이지의 링크로 구매하시면
+      일정액의 수수료를 받지만, 구매 가격은 동일합니다. 제품 선택은 스펙과 사용 목적을 기준으로 작성했습니다.</p>
+    <p class="srcbox">스펙 출처: 쿠팡 상품정보 제공고시, 제조사·판매처 공개 사양(한일의료기, 한일코퍼레이션, 잠온), 에누리·다나와 스펙DB, 리뷰101, 헤이딜·바닥가 가격 기록. 전기료 계산: 주택용 저압 전력량요금 2단계 214.6원/kWh를 감안한 200원/kWh 가정(기후환경요금·연료비조정·부가세 미포함). 가격 확인: 2026-12-19.</p>
+    <p style="margin-top:10px">© 2026 · 문의: 페이지 운영자</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll(".card[data-use]"));
+
+  function apply(filter) {
+    chips.forEach(function (c) {
+      c.setAttribute("aria-pressed", c.getAttribute("data-filter") === filter ? "true" : "false");
+    });
+    cards.forEach(function (card) {
+      var show = filter === "all" || card.getAttribute("data-use") === filter;
+      card.style.display = show ? "" : "none";
+    });
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      apply(chip.getAttribute("data-filter"));
+    });
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('a[data-coupang]'), function (a) {
+    a.addEventListener("click", function (e) {
+      if (a.getAttribute("href") === "#" || a.getAttribute("href") === "") {
+        e.preventDefault();
+        alert("배포 전 이 버튼에 쿠팡파트너스 링크를 넣어야 합니다.\n\n" + a.getAttribute("data-coupang"));
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
