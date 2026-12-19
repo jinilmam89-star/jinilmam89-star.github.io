@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>전기히터 vs 카본히터 vs 라디에이터 전기세 비교 — 한 달 차이 36,000원 (2026년 12월 기준)</title>
+<meta name="description" content="겨울 전기히터 3종(니코 카본 NKH-T600CB 600W · 신일 석영관 SEH-W800S 800W · 끌리젠 9핀 라디에이터 kklizen-9 2,100W)의 정격 소비전력과 하루 4시간·200원/kWh 기준 한 달 전기세를 비교했습니다. 쿠팡 판매가 2026-12-20 확인." />
+<meta name="robots" content="index,follow" />
+<style>
+  :root{
+    --bg:#ffffff;--soft:#f7f8fa;--text:#16181d;--muted:#6b7280;--line:#e5e7eb;
+    --brand:#2563eb;--brand-soft:#eff6ff;--warn:#b45309;--warn-bg:#fffbeb;
+    --ok:#15803d;--ok-bg:#f0fdf4;--radius:14px;
+  }
+  *{box-sizing:border-box;-webkit-text-size-adjust:100%}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;font-size:17px;line-height:1.65;letter-spacing:-.01em}
+  a{color:var(--brand)}
+  .wrap{max-width:760px;margin:0 auto;padding:0 18px 56px}
+  .disclosure{position:sticky;top:0;z-index:20;background:var(--warn-bg);color:#7c2d12;border-bottom:1px solid #fde68a;font-size:13.5px;font-weight:600;padding:9px 18px;text-align:center}
+  header.hero{padding:26px 0 8px}
+  .kicker{display:inline-block;font-size:12.5px;font-weight:700;color:var(--brand);background:var(--brand-soft);padding:4px 10px;border-radius:999px;letter-spacing:0}
+  h1{font-size:1.55rem;line-height:1.32;margin:12px 0 8px;letter-spacing:-.03em}
+  .lead{margin:0;color:#374151;font-size:1rem}
+  .meta{margin-top:12px;color:var(--muted);font-size:13.5px}
+  h2{font-size:1.12rem;margin:34px 0 6px;letter-spacing:-.02em}
+  h2 .num{color:var(--brand)}
+  .sub{color:var(--muted);font-size:14.5px;margin:0 0 14px}
+  .billbox{background:var(--soft);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;font-size:15px;margin-bottom:14px}
+  .billbox b{color:#111827}
+  .card{border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:14px;background:#fff}
+  .card.pick{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+  .card .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+  .badge{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--soft);color:#374151;white-space:nowrap}
+  .badge.best{background:var(--brand);color:#fff}
+  .card h3{margin:0;font-size:1.02rem;line-height:1.4}
+  .price{font-size:1.22rem;font-weight:800;margin:10px 0 2px;letter-spacing:-.02em}
+  .price small{font-size:13px;font-weight:600;color:var(--muted);margin-left:6px}
+  dl.spec{display:grid;grid-template-columns:88px 1fr;gap:6px 10px;margin:12px 0 0;font-size:14.5px}
+  dl.spec dt{color:var(--muted);font-weight:600}
+  dl.spec dd{margin:0}
+  .billrow{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+  .billcell{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--soft)}
+  .billcell .lab{font-size:12.5px;color:var(--muted);font-weight:600}
+  .billcell .val{font-size:1.12rem;font-weight:800;letter-spacing:-.02em}
+  .billcell .mon{font-size:12.5px;color:var(--muted)}
+  .pros{margin:12px 0 0;padding:0;list-style:none;font-size:14.5px}
+  .pros li{padding-left:20px;position:relative;margin-bottom:4px}
+  .pros li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
+  .cons{margin:8px 0 0;padding:0;list-style:none;font-size:14.5px;color:#4b5563}
+  .cons li{padding-left:20px;position:relative;margin-bottom:4px}
+  .cons li::before{content:"−";position:absolute;left:0;color:var(--muted);font-weight:800}
+  .cta{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:50px;margin-top:14px;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;font-size:16px;border-radius:11px}
+  .cta:active{transform:translateY(1px)}
+  .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);-webkit-overflow-scrolling:touch}
+  table{border-collapse:collapse;width:100%;min-width:600px;font-size:14.5px}
+  th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  thead th{background:var(--soft);font-size:13px;position:sticky;top:0}
+  tbody th{font-weight:600;color:#374151;background:#fff;position:sticky;left:0;min-width:96px}
+  tr:last-child th,tr:last-child td{border-bottom:none}
+  .assume{background:var(--warn-bg);border:1px solid #fde68a;border-radius:var(--radius);padding:14px 16px;font-size:14.5px;color:#7c2d12}
+  footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+  .footer-disclosure{background:var(--warn-bg);border:1px solid #fde68a;border-radius:10px;padding:11px 13px;color:#7c2d12;font-weight:600;font-size:13.5px;margin-bottom:14px}
+  .navback{margin-top:20px;font-size:14.5px}
+  @media (min-width:640px){h1{font-size:1.9rem}}
+</style>
+</head>
+<body>
+
+<div class="disclosure">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+
+<div class="wrap">
+  <header class="hero">
+    <span class="kicker">2026년 12월 기준 · 한파 전기세 비교</span>
+    <h1>카본히터 vs 석영관 vs 라디에이터, 한 달 전기세 차이는 36,000원</h1>
+    <p class="lead">전기로 열을 내는 히터는 <strong>카본이든 석영관이든 라디에이터든 같은 W면 전기세가 같습니다.</strong>
+      실제 차이를 만드는 것은 발열체 이름이 아니라 <strong>정격 소비전력(W)</strong>과 <strong>온도조절기(서모스탯)</strong> 유무입니다.
+      하루 4시간 · 200원/kWh 기준으로 600W 카본히터와 2,100W 9핀 라디에이터를 비교하면 한 달 최대 <strong>36,000원(3.5배)</strong> 차이납니다.</p>
+    <p class="meta">가격은 2026-12-20 쿠팡 오픈 API 조회 기준이며 쿠폰·와우할인에 따라 달라질 수 있습니다. 결제 전 판매 페이지를 다시 확인하세요.</p>
+  </header>
+
+  <h2><span class="num">01</span> 먼저, 계산 기준부터</h2>
+  <p class="sub"><strong>소비전력(kW) × 하루 4시간 × 200원/kWh × 30일</strong>을 한 달 최대 전기세로 계산했습니다. 주택용 저압 2단계(214.6원/kWh)를 감안한 단순 비교값입니다(누진 3단계 진입 시 실제 요금은 더 높을 수 있음).</p>
+  <div class="billbox">
+    <b>최대 전기세(정격 100% 연속 가동) = 정격W ÷ 1000 × 4h × 200원 × 30일</b><br>
+    600W (카본) → 72kWh/월 → <b>480원/일 · 14,400원/월</b><br>
+    800W (석영관 강) → 96kWh/월 → <b>640원/일 · 19,200원/월</b> (약 400W: <b>9,600원/월</b>)<br>
+    2,100W (9핀 라디에이터) → 252kWh/월 → <b>1,680원/일 · 최대 50,400원/월</b>
+  </div>
+  <div class="assume">
+    <b>중요한 변수: 온도조절기(서모스탯)</b> — 라디에이터는 설정 온도에 닿으면 열선을 껐다 켜므로 실제 전기세는 최대치(50,400원)보다 낮게 나옵니다. 반대로 단계 스위치만 있는 카본·석영관 히터는 켜 둔 동안 해당 단계의 W를 그대로 씁니다.
+  </div>
+
+  <h2><span class="num">02</span> 세 가지 선택</h2>
+
+  <article class="card pick">
+    <div class="top">
+      <h3>A안 — 니코 타워형 카본히터 (NKH-T600CB)</h3>
+      <span class="badge best">저전력 · 좌우회전</span>
+    </div>
+    <div class="price">34,400원 <small>2026-12-20 쿠팡 기준</small></div>
+    <div class="billrow">
+      <div class="billcell">
+        <div class="lab">하루 4시간 (600W)</div>
+        <div class="val">480원</div>
+        <div class="mon">2.4 kWh/일</div>
+      </div>
+      <div class="billcell">
+        <div class="lab">한 달 (30일)</div>
+        <div class="val">14,400원</div>
+        <div class="mon">72 kWh/월</div>
+      </div>
+    </div>
+    <dl class="spec">
+      <dt>발열 방식</dt><dd>카본 타워형 · 좌우회전</dd>
+      <dt>소비전력</dt><dd>정격 600W (2단 조절)</dd>
+      <dt>크기·무게</dt><dd>230×230×625mm · 1.5kg</dd>
+      <dt>안전기능</dt><dd>안전망 · 전도(넘어짐) 안전장치</dd>
+    </dl>
+    <ul class="pros">
+      <li>세 제품 중 정격 소비전력이 가장 낮아(600W) 한 달 최대 14,400원선</li>
+      <li>좌우 회전으로 발밑·책상 주변을 고르게 쬐기 좋음</li>
+    </ul>
+    <ul class="cons">
+      <li>받침이 가벼운 편이라 걸려 넘어지지 않는 자리에 두는 것이 안전</li>
+    </ul>
+    <a class="cta" href="https://link.coupang.com/a/jCvaHXWkdU" target="_blank" rel="nofollow sponsored noopener">쿠팡에서 니코 NKH-T600CB 최저가 확인 →</a>
+  </article>
+
+  <article class="card">
+    <div class="top">
+      <h3>B안 — 신일 전기 석영관 히터 (SEH-W800S)</h3>
+      <span class="badge">초가성비 · 400W 약단</span>
+    </div>
+    <div class="price">19,900원 <small>2026-12-20 쿠팡 기준</small></div>
+    <div class="billrow">
+      <div class="billcell">
+        <div class="lab">하루 4시간 (약 400W / 강 800W)</div>
+        <div class="val">320 / 640원</div>
+        <div class="mon">1.6 / 3.2 kWh/일</div>
+      </div>
+      <div class="billcell">
+        <div class="lab">한 달 (30일)</div>
+        <div class="val">9,600 / 19,200원</div>
+        <div class="mon">48 / 96 kWh/월</div>
+      </div>
+    </div>
+    <dl class="spec">
+      <dt>발열 방식</dt><dd>석영관 스토브형 (2줄 발열체)</dd>
+      <dt>소비전력</dt><dd>약 400W / 강 800W (2단 스위치)</dd>
+      <dt>안전기능</dt><dd>안전망 · 전도안전장치 (2중 안전)</dd>
+    </dl>
+    <ul class="pros">
+      <li>2만 원 이하 본체 가격, 약 400W로만 쓰면 한 달 9,600원 수준</li>
+      <li>신일전자 스테디셀러 구조로 단순하고 직관적인 버튼 조작</li>
+    </ul>
+    <ul class="cons">
+      <li>정면 위주 국소 난방이며 좌우 회전·타이머·리모컨 없음</li>
+    </ul>
+    <a class="cta" href="https://link.coupang.com/a/jCvaH249mK" target="_blank" rel="nofollow sponsored noopener">쿠팡에서 신일 SEH-W800S 최저가 확인 →</a>
+  </article>
+
+  <article class="card">
+    <div class="top">
+      <h3>C안 — 끌리젠 이동식 9핀 라디에이터 (kklizen-9)</h3>
+      <span class="badge">무소음 · 방 전체 보조</span>
+    </div>
+    <div class="price">132,550원 <small>2026-12-20 쿠팡 기준</small></div>
+    <div class="billrow">
+      <div class="billcell">
+        <div class="lab">하루 4시간 (최대 2,100W)</div>
+        <div class="val">최대 1,680원</div>
+        <div class="mon">8.4 kWh/일</div>
+      </div>
+      <div class="billcell">
+        <div class="lab">한 달 (30일, 연속 가동 시)</div>
+        <div class="val">최대 50,400원</div>
+        <div class="mon">252 kWh/월</div>
+      </div>
+    </div>
+    <dl class="spec">
+      <dt>발열 방식</dt><dd>9핀 오일 라디에이터 (무소음 대류)</dd>
+      <dt>소비전력</dt><dd>정격 2,100W</dd>
+      <dt>조절기능</dt><dd>미세온도조절 (5~50℃) · 타이머</dd>
+      <dt>안전·이동</dt><dd>안전망 · 전도안전 · 이동바퀴·손잡이</dd>
+    </dl>
+    <ul class="pros">
+      <li>바람 소리와 건조함이 적은 무소음 방 전체 보조 난방</li>
+      <li>5~50℃ 온도조절기 작동 시 설정 온도 도달 후 자동 일시 정지</li>
+    </ul>
+    <ul class="cons">
+      <li>연속 가동 시 소비전력이 커 누진 구간(400kWh 초과) 진입 주의</li>
+      <li>오일이 데워지는 데 초기 시간이 걸리고 본체 부피·무게가 큼</li>
+    </ul>
+    <a class="cta" href="https://link.coupang.com/a/jCvaH73hJs" target="_blank" rel="nofollow sponsored noopener">쿠팡에서 끌리젠 9핀 라디에이터 확인 →</a>
+  </article>
+
+  <h2><span class="num">03</span> 한눈에 보는 3종 비교표</h2>
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr>
+          <th>항목</th>
+          <th>A. 니코 NKH-T600CB</th>
+          <th>B. 신일 SEH-W800S</th>
+          <th>C. 끌리젠 kklizen-9</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><th>방식</th><td>카본 타워형</td><td>석영관 스토브형</td><td>9핀 라디에이터</td></tr>
+        <tr><th>가격(12/20)</th><td>34,400원</td><td>19,900원</td><td>132,550원</td></tr>
+        <tr><th>정격 W</th><td>600W</td><td>800W (약 400W)</td><td>2,100W</td></tr>
+        <tr><th>1일(4시간)</th><td>480원</td><td>약 320 / 강 640원</td><td>최대 1,680원*</td></tr>
+        <tr><th>1개월(30일)</th><td>14,400원</td><td>약 9,600 / 강 19,200원</td><td>최대 50,400원*</td></tr>
+        <tr><th>추천 공간</th><td>책상·1인 좌석</td><td>발밑 국소 난방</td><td>침실·아이방 보조</td></tr>
+        <tr><th>핵심 특징</th><td>좌우회전·2단</td><td>2만 원 이하 가성비</td><td>무소음·5~50℃ 조절</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="meta">* 라디에이터는 온도조절기(서모스탯) 작동으로 실제 전기세가 최대치보다 낮게 나올 수 있습니다. 다만 초기 예열과 단열이 약한 방에서는 정격에 가깝게 소모됩니다.</p>
+
+  <div class="navback"><a href="../">← 가전 비교표 모음으로 돌아가기</a></div>
+
+  <footer>
+    <div class="footer-disclosure">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+    <p>소비전력 출처: 한국에너지공단 효율관리제도 공개 자료, 에누리·다나와 상품정보, 쿠팡 상품정보고시 (2026-12-20 확인). 가격·옵션은 실시간 변동될 수 있습니다.</p>
+  </footer>
+</div>
+</body>
+</html>
