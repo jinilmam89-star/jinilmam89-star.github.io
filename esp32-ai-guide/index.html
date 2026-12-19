@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>ESP32 Xiaozhi AI 보드 3분 한글 설치 가이드 — 3만 원대 책상 위 AI 음성 챗봇·날씨 시계</title>
+<meta name="description" content="중국어·영문 설명서 없이 ESP32-S3 1.54인치 LCD Xiaozhi AI 보드(3만 원대)를 2.4GHz Wi-Fi 연결부터 xiaozhi.me 6자리 코드 등록까지 3분 만에 설정하는 한글 가이드. 전원 버튼, BOOT 버튼, 192.168.4.1, 아이폰 핫스팟 최대 호환성, 자주 막히는 문제 4가지." />
+<meta name="robots" content="index,follow" />
+<meta name="color-scheme" content="light dark" />
+<meta property="og:title" content="ESP32 Xiaozhi AI 보드 3분 한글 설치 가이드" />
+<meta property="og:description" content="중국어·영문 설명서 없이, 3만 원대 보드로 책상 위 AI 음성 챗봇·날씨 시계 켜기" />
+<meta property="og:type" content="article" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<style>
+  :root{
+    --bg:#ffffff;--soft:#f5f6f7;--card:#ffffff;--text:#15171b;--sub:#434852;--muted:#6b7280;
+    --line:#e5e7eb;--line-strong:#d1d5db;--btn:#111214;--btn-text:#ffffff;--chip:#f2f3f5;
+    --warn:#8a4b08;--warn-bg:#fff8e8;--warn-line:#f1d9a8;--radius:16px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0d0e11;--soft:#16181c;--card:#141619;--text:#f1f3f5;--sub:#c5c9d1;--muted:#9199a6;
+      --line:#262a31;--line-strong:#363b45;--btn:#f1f3f5;--btn-text:#101114;--chip:#1c1f24;
+      --warn:#f0c67a;--warn-bg:#231c0e;--warn-line:#443620;--radius:16px;
+    }
+  }
+  *{box-sizing:border-box;-webkit-text-size-adjust:100%}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--text);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    font-size:17px;line-height:1.68;letter-spacing:-.012em;
+    word-break:keep-all;overflow-wrap:anywhere;
+  }
+  a{color:inherit}
+  .disclosure{
+    position:sticky;top:0;z-index:20;background:var(--warn-bg);color:var(--warn);
+    border-bottom:1px solid var(--warn-line);font-size:13px;font-weight:600;
+    padding:9px 16px;text-align:center;line-height:1.45;
+  }
+  .wrap{max-width:720px;margin:0 auto;padding:0 18px 56px}
+  header.hero{padding:30px 0 10px}
+  .kicker{
+    display:inline-block;font-size:12.5px;font-weight:700;color:var(--sub);
+    background:var(--chip);border:1px solid var(--line);padding:4px 11px;border-radius:999px;letter-spacing:0;
+  }
+  h1{font-size:1.62rem;line-height:1.3;margin:14px 0 10px;letter-spacing:-.035em;font-weight:800}
+  .lead{margin:0;color:var(--sub);font-size:1rem}
+  .lead strong{color:var(--text);font-weight:700}
+  .meta{margin-top:12px;color:var(--muted);font-size:13px}
+  nav.toc{display:flex;flex-wrap:wrap;gap:8px;padding:18px 0 6px}
+  nav.toc a{
+    display:inline-flex;align-items:center;min-height:40px;padding:7px 13px;border-radius:999px;
+    border:1px solid var(--line);background:var(--card);color:var(--sub);
+    text-decoration:none;font-size:14px;font-weight:600;
+  }
+  nav.toc a:active{background:var(--chip)}
+  h2{font-size:1.2rem;margin:40px 0 6px;letter-spacing:-.025em;font-weight:800}
+  h2 .num{color:var(--muted);font-weight:700;margin-right:6px;font-variant-numeric:tabular-nums}
+  .sub{color:var(--muted);font-size:14.5px;margin:0 0 16px}
+  .card{
+    border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin-bottom:14px;
+    background:var(--card);
+  }
+  .card .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+  .badge{
+    flex:0 0 auto;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;
+    background:var(--chip);color:var(--sub);white-space:nowrap;border:1px solid var(--line);
+  }
+  .card h3{margin:0;font-size:1.04rem;line-height:1.42;font-weight:750;letter-spacing:-.02em}
+  .price{font-size:1.3rem;font-weight:800;margin:10px 0 2px;letter-spacing:-.02em}
+  .price small{font-size:13px;font-weight:600;color:var(--muted);margin-left:6px;letter-spacing:0}
+  dl.spec{display:grid;grid-template-columns:86px 1fr;gap:6px 10px;margin:12px 0 0;font-size:14.5px}
+  dl.spec dt{color:var(--muted);font-weight:600}
+  dl.spec dd{margin:0;color:var(--sub)}
+  .cta{
+    display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:52px;
+    margin-top:16px;background:var(--btn);color:var(--btn-text);text-decoration:none;
+    font-weight:700;font-size:16px;border-radius:12px;padding:10px 14px;text-align:center;
+  }
+  .cta:active{transform:translateY(1px);opacity:.92}
+  .note{font-size:12.5px;color:var(--muted);margin:8px 0 0;text-align:center}
+  .caution{
+    border:1px solid var(--warn-line);background:var(--warn-bg);color:var(--warn);
+    border-radius:var(--radius);padding:14px 16px;font-size:14.5px;margin:4px 0 14px;
+  }
+  .caution b{font-weight:750}
+  .step{
+    position:relative;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);
+    padding:18px 18px 16px;margin-bottom:14px;
+  }
+  .step .stephead{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+  .step .n{
+    flex:0 0 auto;width:34px;height:34px;border-radius:10px;background:var(--btn);color:var(--btn-text);
+    display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:15px;
+  }
+  .step .tag{font-size:12.5px;font-weight:700;color:var(--muted);letter-spacing:0}
+  .step h3{margin:0;font-size:1.08rem;line-height:1.4;font-weight:800;letter-spacing:-.02em}
+  .step ol{margin:10px 0 0;padding-left:20px;color:var(--sub);font-size:15.5px}
+  .step ol li{margin-bottom:8px}
+  .step ol li:last-child{margin-bottom:0}
+  .step p{margin:8px 0 0;color:var(--sub);font-size:15.5px}
+  .step .mini{font-size:13.5px;color:var(--muted);margin-top:10px}
+  code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:.9em;background:var(--chip);border:1px solid var(--line);border-radius:6px;
+    padding:1px 6px;color:var(--text);white-space:nowrap;
+  }
+  .flow{
+    display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:10px 0 0;
+    font-size:13px;color:var(--muted);
+  }
+  .flow span{background:var(--chip);border:1px solid var(--line);border-radius:8px;padding:4px 8px;font-weight:600;color:var(--sub)}
+  .flow i{font-style:normal;color:var(--muted)}
+  details{border:1px solid var(--line);border-radius:var(--radius);background:var(--card);padding:0 16px;margin-bottom:10px}
+  details summary{font-weight:750;cursor:pointer;list-style:none;padding:15px 0;font-size:15.5px;position:relative;padding-right:28px}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";position:absolute;right:2px;top:14px;color:var(--muted);font-weight:700;font-size:19px;line-height:1}
+  details[open] summary::after{content:"–"}
+  details .ans{padding:0 0 15px;color:var(--sub);font-size:15px;border-top:1px solid var(--line);padding-top:12px}
+  details .ans p{margin:0 0 8px}
+  details .ans p:last-child{margin-bottom:0}
+  .links{border:1px solid var(--line);border-radius:var(--radius);background:var(--card);padding:6px 16px;margin-top:4px}
+  .links a{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 0;text-decoration:none;border-bottom:1px solid var(--line);font-size:15px;font-weight:650;color:var(--text)}
+  .links a:last-child{border-bottom:none}
+  .links a small{display:block;font-weight:500;color:var(--muted);font-size:12.5px;margin-top:2px}
+  .links a .arrow{color:var(--muted);flex:0 0 auto;font-weight:700}
+  footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+  .footer-disclosure{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:10px;padding:11px 13px;color:var(--warn);font-weight:600;font-size:13px;margin-bottom:14px;line-height:1.5}
+  .srcbox{margin-top:10px}
+  @media (min-width:640px){h1{font-size:1.95rem}.wrap{padding-left:24px;padding-right:24px}}
+  @media print{.disclosure{position:static}.cta{display:none}}
+</style>
+</head>
+<body>
+
+<!-- =========================================================================
+  ESP32 Xiaozhi AI 보드 3분 한글 설치 가이드 (esp32-ai-guide)
+  가격 확인일: 2026-12-19 (쿠팡 판매가 · 쿠팡파트너스 오픈 API 검색)
+  보드   DeepSeek Xiaozhi AI 채팅 로봇 1.54 인치 LCD 디스플레이 화면
+         WIFI 날씨 클록 ESP32-S3 N16R8 개발 보드 B — 33,670원 (정가 50,500원)
+         쿠팡 상품번호 8930911703 · https://link.coupang.com/a/jBvAoMpsFo
+  케이블 삼성전자 USB 3.0 to Type-C 케이블 SU-AC3010 — 11,490원 (1m, A↔C, 5Gbps)
+         쿠팡 상품번호 7180829929 · https://link.coupang.com/a/jBvAoQ9uc8
+  단축 링크: 쿠팡파트너스 deeplink API 발급, 302 → lptag=AF6904031 확인
+  설치 정보 출처: docs.xiaozhi.me(배선·바인딩·펌웨어 문서),
+    docs.waveshare.com ESP32-S3-Touch-LCD-1.54 XiaoZhi_AI, Spotpear ESP32-AI Series User Guide
+========================================================================== -->
+
+<div class="disclosure">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+
+<div class="wrap">
+  <header class="hero">
+    <span class="kicker">ESP32-S3 · 1.54인치 LCD · 3만 원대</span>
+    <h1>ESP32 Xiaozhi AI 보드<br>3분 한글 설치 가이드</h1>
+    <p class="lead">중국어·영문 설명서 없이, <strong>3만 원대 보드</strong>로 책상 위 <strong>AI 음성 챗봇·날씨 시계</strong> 켜기</p>
+    <p class="meta">가격·정보 확인: 2026-12-19 · 공식 문서(docs.xiaozhi.me · docs.waveshare.com · Spotpear) 기준 · 쿠팡 판매가</p>
+  </header>
+
+  <nav class="toc" aria-label="바로 가기">
+    <a href="#parts">01 부품 사는 곳</a>
+    <a href="#steps">02 설치 3단계</a>
+    <a href="#faq">03 자주 막히는 문제</a>
+    <a href="#firmware">04 펌웨어·공식 문서</a>
+  </nav>
+
+  <h2 id="parts"><span class="num">01</span>부품 사는 곳</h2>
+  <p class="sub">딱 두 가지면 됩니다. 보드 하나, 그리고 데이터가 되는 USB-C 케이블 하나.</p>
+
+  <article class="card">
+    <div class="top">
+      <h3>보드 — DeepSeek Xiaozhi AI 채팅 로봇 1.54인치 LCD ESP32-S3 개발 보드 B</h3>
+      <span class="badge">필수</span>
+    </div>
+    <div class="price">33,670원 <small>쿠팡 판매가 · 정가 50,500원 · 12/19 확인</small></div>
+    <dl class="spec">
+      <dt>칩</dt><dd>ESP32-S3 · N16R8 (16MB Flash · 8MB PSRAM)</dd>
+      <dt>화면</dt><dd>1.54인치 LCD 240×240 · 날씨 시계 화면</dd>
+      <dt>무선</dt><dd>Wi-Fi 2.4GHz · Bluetooth 5 (LE)</dd>
+      <dt>전원</dt><dd>Type-C (전원·충전·데이터) · 전원 버튼 · BOOT 버튼</dd>
+      <dt>기본 펌웨어</dt><dd>Xiaozhi AI (제조사 계열 기본 탑재 — 구매 페이지에서 확인)</dd>
+    </dl>
+    <a class="cta" href="https://link.coupang.com/a/jBvAoMpsFo" rel="nofollow sponsored" target="_blank">보드 쿠팡에서 보기 →</a>
+    <p class="note">쿠팡 단축 링크 · 구매 시 쿠팡파트너스 수수료를 받습니다.</p>
+  </article>
+
+  <article class="card">
+    <div class="top">
+      <h3>준비물 — 데이터 전송이 되는 USB-C 케이블</h3>
+      <span class="badge">필수</span>
+    </div>
+    <div class="price">11,490원 <small>삼성전자 SU-AC3010 · 1m · 12/19 확인</small></div>
+    <dl class="spec">
+      <dt>단자</dt><dd>USB-A ↔ USB-C</dd>
+      <dt>규격</dt><dd>USB 3.0 · 최대 5Gbps 데이터 전송</dd>
+      <dt>길이</dt><dd>1m · 블랙</dd>
+      <dt>왜 필요한가</dt><dd>보드는 전원뿐 아니라 펌웨어·포트 연결에 데이터 선이 필요합니다. 충전 전용 케이블(전원선만 있는 선)로는 컴퓨터가 보드를 인식하지 못합니다.</dd>
+    </dl>
+    <a class="cta" href="https://link.coupang.com/a/jBvAoQ9uc8" rel="nofollow sponsored" target="_blank">데이터 케이블 쿠팡에서 보기 →</a>
+    <p class="note">쿠팡 단축 링크 · 구매 시 쿠팡파트너스 수수료를 받습니다.</p>
+  </article>
+
+  <div class="caution">
+    <b>구매 전 구성 확인.</b> 이 보드 계열은 판매처마다 옵션이 나뉩니다 — <b>마이크·스피커 포함 여부</b>, 배터리 포함/미포함, 터치/비터치. 쿠팡 구매 페이지의 상품명·옵션·상세 그림에서 <b>마이크와 스피커가 들어 있는 키트인지</b> 꼭 확인하고 주문하세요. 마이크·스피커가 없으면 음성 대화 대신 글자 대화만 됩니다.
+  </div>
+
+  <h2 id="steps"><span class="num">02</span>3분 설치 순서</h2>
+  <p class="sub">순서는 딱 세 개입니다. 전원 켜기 → 2.4GHz 와이파이 연결 → xiaozhi.me에 6자리 코드 등록.</p>
+
+  <article class="step">
+    <div class="stephead">
+      <span class="n">1</span>
+      <div>
+        <div class="tag">약 10초 · 전원</div>
+        <h3>전원 켜기 / 끄기</h3>
+      </div>
+    </div>
+    <ol>
+      <li><b>켜기:</b> 전원 버튼을 <b>1초</b> 누릅니다. (USB-C를 꽂으면 전원이 들어오는 모델도 있습니다.)</li>
+      <li><b>끄기:</b> 전원 버튼을 <b>5초 이상 길게</b> 누릅니다. 화면이 꺼질 때까지 누르고 계세요.</li>
+    </ol>
+    <p class="mini">처음 한 번만 설정하면, 다음부터는 전원만 켜면 그대로 연결됩니다.</p>
+  </article>
+
+  <article class="step">
+    <div class="stephead">
+      <span class="n">2</span>
+      <div>
+        <div class="tag">약 1분 · Wi-Fi는 2.4GHz만</div>
+        <h3>폰으로 기기 핫스팟에 접속 → 우리 집 와이파이 연결</h3>
+      </div>
+    </div>
+    <ol>
+      <li>전원을 켜면 보드가 <code>Xiaozhi-xxxx</code> 이름의 Wi-Fi 핫스팟을 엽니다. (이미 설정된 기기에서 다시 바꿀 때는 재부팅 직후 <b>BOOT 버튼</b>을 짧게 누르세요.)</li>
+      <li>폰 Wi-Fi 목록에서 <code>Xiaozhi-xxxx</code>에 접속합니다. “인터넷 없음”이 떠도 <b>다른 와이파이로 바꾸지 말고 그대로 유지</b>하세요.</li>
+      <li>잠시 뒤 설정 페이지가 자동으로 뜹니다. 안 뜨면 브라우저 <b>주소창</b>에 <code>http://192.168.4.1</code>을 입력합니다. (검색창 아님 · https 아님)</li>
+      <li>목록에서 <b>2.4GHz</b> 와이파이를 고르고 비밀번호를 입력한 뒤 <b>Connect</b>를 누릅니다.</li>
+    </ol>
+    <p class="mini">5GHz 와이파이는 지원하지 않습니다. 아이폰 핫스팟을 쓸 때는 <b>설정 → 개인용 핫스팟 → ‘최대 호환성’</b>을 켜세요.</p>
+    <div class="flow" aria-label="2단계 순서"><span>Xiaozhi-xxxx 접속</span><i>→</i><span>http://192.168.4.1</span><i>→</i><span>2.4GHz 와이파이 선택</span><i>→</i><span>비밀번호 입력 · Connect</span></div>
+  </article>
+
+  <article class="step">
+    <div class="stephead">
+      <span class="n">3</span>
+      <div>
+        <div class="tag">약 1분 · 6자리 코드</div>
+        <h3>xiaozhi.me 콘솔에 기기 등록 → 대화 시작</h3>
+      </div>
+    </div>
+    <ol>
+      <li>와이파이에 연결되면 보드 화면에 <b>6자리 기기 인증코드</b>가 표시됩니다. (음성으로도 알려 줍니다.)</li>
+      <li>폰이나 PC 브라우저에서 <code>xiaozhi.me</code>에 접속 → <b>콘솔(Console)</b>에 로그인합니다.</li>
+      <li><b>기기 추가(Add Device)</b>를 누르고, 화면에 뜬 <b>6자리 코드</b>를 입력합니다.</li>
+      <li>기기를 재부팅한 뒤 연결을 기다립니다. <b>BOOT 버튼</b>을 한 번 눌러 말을 걸면 대화가 시작됩니다. 말하는 중에 다시 누르면 끊습니다.</li>
+    </ol>
+    <p class="mini">콘솔의 역할·음성 설정에서 <b>대화 언어를 한국어</b>로 고르고 음성도 선택할 수 있습니다. 6자리 코드는 남에게 보여 주지 마세요.</p>
+    <div class="flow" aria-label="3단계 순서"><span>6자리 코드 확인</span><i>→</i><span>xiaozhi.me 콘솔 로그인</span><i>→</i><span>기기 추가 · 코드 입력</span><i>→</i><span>재부팅 · BOOT로 말 걸기</span></div>
+  </article>
+
+  <h2 id="faq"><span class="num">03</span>자주 막히는 문제 4가지</h2>
+  <p class="sub">설치할 때 실제로 가장 많이 걸리는 곳입니다.</p>
+
+  <details open>
+    <summary>5GHz 와이파이에 연결이 안 돼요</summary>
+    <div class="ans">
+      <p>이 보드는 <b>2.4GHz 와이파이만</b> 지원합니다(ESP32-S3 2.4GHz 802.11 b/g/n). 5GHz 전용 SSID는 목록에 나오지 않거나 연결되지 않습니다.</p>
+      <p>공유기의 2.4GHz SSID를 고르세요. 2.4GHz와 5GHz가 같은 이름이면 공유기 설정에서 두 대역을 분리하거나, 스마트폰 핫스팟을 <b>2.4GHz</b>로 켜서 테스트해 보세요. 아이폰 핫스팟은 <b>설정 → 개인용 핫스팟 → 최대 호환성</b>을 켜면 2.4GHz로 열립니다.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>192.168.4.1 페이지가 안 떠요</summary>
+    <div class="ans">
+      <p>먼저 폰이 아직 <code>Xiaozhi-xxxx</code> 핫스팟에 붙어 있는지 확인하세요. “인터넷 없음” 알림이 떠도 다른 네트워크로 자동 전환하지 말고 연결을 유지해야 합니다.</p>
+      <p>주소는 검색창이 아니라 <b>브라우저 주소창</b>에 <code>http://192.168.4.1</code>로 입력합니다. <code>https</code>는 안 됩니다. VPN이나 자동 네트워크 전환(모바일 데이터 우선)이 켜져 있으면 끄고, 그래도 안 되면 핫스팟에 다시 접속해 보세요.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>데이터 케이블과 충전 전용 케이블은 어떻게 다른가요?</summary>
+    <div class="ans">
+      <p>충전 전용 케이블은 안에 전원선만 있고 <b>데이터 선(D+·D−)이 없어서</b>, 꽂으면 충전은 되지만 컴퓨터가 보드를 인식하지 못합니다. 펌웨어를 굽거나 포트를 잡을 때 반드시 <b>데이터 전송이 되는 케이블</b>이 필요합니다.</p>
+      <p>구분법: 그 케이블로 스마트폰을 PC에 연결했을 때 파일 전송이 되면 데이터 선이 살아 있는 것입니다. 포트가 안 잡히면 <b>BOOT 버튼을 누른 채로</b> USB를 꽂고 BOOT를 놓아 다운로드 모드로 들어가 보세요.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>오프라인으로도 쓸 수 있나요?</summary>
+    <div class="ans">
+      <p>아니요. XiaoZhi는 <b>인터넷 연결이 있어야</b> 동작합니다. 인터넷에 연결된 서버에서 음성 인식·대화(LLM)·음성 합성을 처리하기 때문입니다.</p>
+      <p>기본 설정은 <b>공식 XiaoZhi 서버(xiaozhi.me)</b>에 연결됩니다. 자체 서버로 바꾸는 것은 별도 설정과 개발이 필요합니다.</p>
+    </div>
+  </details>
+
+  <h2 id="firmware"><span class="num">04</span>참고 — 펌웨어·공식 문서</h2>
+  <p class="sub">보통은 위 3단계로 끝납니다. 출고 펌웨어가 안 올라오거나 다시 설치해야 할 때만 보세요. <b>보드 모델이 다르면 펌웨어도 달라야 하니</b>, 먼저 판매 페이지의 모델명(ESP32-S3 · 1.54인치 LCD · N16R8)을 확인하세요.</p>
+
+  <div class="links">
+    <a href="https://docs.xiaozhi.me/en/getting-started/wifi-and-binding.html" target="_blank" rel="noopener">
+      <span>XiaoZhi 공식 문서 — Wi-Fi 연결 · 기기 등록<small>docs.xiaozhi.me · 6자리 코드, 2.4GHz, 192.168.4.1</small></span>
+      <span class="arrow">↗</span>
+    </a>
+    <a href="https://docs.xiaozhi.me/en/firmware/flashing.html" target="_blank" rel="noopener">
+      <span>XiaoZhi 공식 문서 — 펌웨어 굽기(웹 플래셔)<small>docs.xiaozhi.me · Chrome/Edge, 데이터 케이블, BOOT+RESET 다운로드 모드</small></span>
+      <span class="arrow">↗</span>
+    </a>
+    <a href="https://github.com/78/xiaozhi-esp32/releases" target="_blank" rel="noopener">
+      <span>XiaoZhi 공식 GitHub — 펌웨어 릴리스<small>github.com/78/xiaozhi-esp32 · 보드별 사전 빌드 펌웨어</small></span>
+      <span class="arrow">↗</span>
+    </a>
+    <a href="https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.54/XiaoZhi_AI" target="_blank" rel="noopener">
+      <span>Waveshare — ESP32-S3-Touch-LCD-1.54 XiaoZhi AI 가이드<small>docs.waveshare.com · 같은 1.54인치 계열 보드의 펌웨어 플래시 안내</small></span>
+      <span class="arrow">↗</span>
+    </a>
+    <a href="https://github.com/waveshareteam/ESP32-AIChats/tree/master/xiaozhi-esp32" target="_blank" rel="noopener">
+      <span>Waveshare GitHub — XiaoZhi 펌웨어 모음<small>github.com/waveshareteam/ESP32-AIChats · 보드별 펌웨어</small></span>
+      <span class="arrow">↗</span>
+    </a>
+    <a href="https://spotpear.com/wiki/ESP32-S3-AI-1.54-inch-LCD-Display-TouchScreen-N16R8-muma-DeepSeek.html" target="_blank" rel="noopener">
+      <span>Spotpear — 이 보드 계열 사용 설명서<small>spotpear.com · 전원 버튼, BOOT 버튼 위치, 공장 펌웨어 복구</small></span>
+      <span class="arrow">↗</span>
+    </a>
+  </div>
+
+  <footer>
+    <div class="footer-disclosure">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+    <p>가격은 2026-12-19 확인 기준(쿠팡 판매가)이며 판매처·쿠폰·재고에 따라 달라집니다. 본 페이지의 링크로 구매하시면 일정액의 수수료를 받지만 구매 가격은 동일합니다.</p>
+    <p class="srcbox">설치 정보 출처: docs.xiaozhi.me (Wi-Fi 연결·기기 등록·펌웨어 문서), docs.waveshare.com ESP32-S3-Touch-LCD-1.54 XiaoZhi AI 가이드, Spotpear ESP32-AI Series User Guide / 1.54인치 보드 위키, github.com/78/xiaozhi-esp32. 보드·케이블 가격: 쿠팡파트너스 오픈 API 검색 결과(2026-12-19).</p>
+    <p style="margin-top:10px">© 2026 · 페이지 운영자</p>
+  </footer>
+</div>
+
+</body>
+</html>
