@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>온수매트 전기세 비교 2026 — 나비엔 350W vs 보튼 400W vs 일월 480W</title>
+<meta name="description" content="겨울 온수매트 3종(경동나비엔 EMW520-QS 350W · 보튼 BT-2511 400W · 일월 품안애 612D 480W)의 정격 소비전력과 하루 8시간·200원/kWh 기준 하룻밤·한 달 전기세를 비교했습니다. 쿠팡 판매가 2026-12-20 확인." />
+<meta name="robots" content="index,follow" />
+<style>
+  :root{
+    --bg:#ffffff;--soft:#f7f8fa;--text:#16181d;--muted:#6b7280;--line:#e5e7eb;
+    --brand:#2563eb;--brand-soft:#eff6ff;--warn:#b45309;--warn-bg:#fffbeb;
+    --ok:#15803d;--ok-bg:#f0fdf4;--radius:14px;
+  }
+  *{box-sizing:border-box;-webkit-text-size-adjust:100%}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;font-size:17px;line-height:1.65;letter-spacing:-.01em}
+  a{color:var(--brand)}
+  .wrap{max-width:760px;margin:0 auto;padding:0 18px 56px}
+  .disclosure{position:sticky;top:0;z-index:20;background:var(--warn-bg);color:#7c2d12;border-bottom:1px solid #fde68a;font-size:13.5px;font-weight:600;padding:9px 18px;text-align:center}
+  header.hero{padding:26px 0 8px}
+  .kicker{display:inline-block;font-size:12.5px;font-weight:700;color:var(--brand);background:var(--brand-soft);padding:4px 10px;border-radius:999px;letter-spacing:0}
+  h1{font-size:1.55rem;line-height:1.32;margin:12px 0 8px;letter-spacing:-.03em}
+  .lead{margin:0;color:#374151;font-size:1rem}
+  .meta{margin-top:12px;color:var(--muted);font-size:13.5px}
+  h2{font-size:1.12rem;margin:34px 0 6px;letter-spacing:-.02em}
+  h2 .num{color:var(--brand)}
+  .sub{color:var(--muted);font-size:14.5px;margin:0 0 14px}
+  .billbox{background:var(--soft);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;font-size:15px;margin-bottom:14px}
+  .billbox b{color:#111827}
+  .card{border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:14px;background:#fff}
+  .card.pick{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+  .card .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+  .badge{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--soft);color:#374151;white-space:nowrap}
+  .badge.best{background:var(--brand);color:#fff}
+  .card h3{margin:0;font-size:1.02rem;line-height:1.4}
+  .price{font-size:1.22rem;font-weight:800;margin:10px 0 2px;letter-spacing:-.02em}
+  .price small{font-size:13px;font-weight:600;color:var(--muted);margin-left:6px}
+  dl.spec{display:grid;grid-template-columns:88px 1fr;gap:6px 10px;margin:12px 0 0;font-size:14.5px}
+  dl.spec dt{color:var(--muted);font-weight:600}
+  dl.spec dd{margin:0}
+  .billrow{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+  .billcell{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--soft)}
+  .billcell .lab{font-size:12.5px;color:var(--muted);font-weight:600}
+  .billcell .val{font-size:1.12rem;font-weight:800;letter-spacing:-.02em}
+  .billcell .mon{font-size:12.5px;color:var(--muted)}
+  .pros{margin:12px 0 0;padding:0;list-style:none;font-size:14.5px}
+  .pros li{padding-left:20px;position:relative;margin-bottom:4px}
+  .pros li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
+  .cons{margin:8px 0 0;padding:0;list-style:none;font-size:14.5px;color:#4b5563}
+  .cons li{padding-left:20px;position:relative;margin-bottom:4px}
+  .cons li::before{content:"−";position:absolute;left:0;color:var(--muted);font-weight:800}
+  .cta{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:50px;margin-top:14px;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;font-size:16px;border-radius:11px}
+  .cta:active{transform:translateY(1px)}
+  .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);-webkit-overflow-scrolling:touch}
+  table{border-collapse:collapse;width:100%;min-width:600px;font-size:14.5px}
+  th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  thead th{background:var(--soft);font-size:13px;position:sticky;top:0}
+  tbody th{font-weight:600;color:#374151;background:#fff;position:sticky;left:0;min-width:96px}
+  tr:last-child th,tr:last-child td{border-bottom:none}
+  .assume{background:var(--warn-bg);border:1px solid #fde68a;border-radius:var(--radius);padding:14px 16px;font-size:14.5px;color:#7c2d12}
+  footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+  .footer-disclosure{background:var(--warn-bg);border:1px solid #fde68a;border-radius:10px;padding:11px 13px;color:#7c2d12;font-weight:600;font-size:13.5px;margin-bottom:14px}
+  .navback{margin-top:20px;font-size:14.5px}
+  @media (min-width:640px){h1{font-size:1.9rem}}
+</style>
+</head>
+<body>
+
+<div class="disclosure">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+
+<div class="wrap">
+  <header class="hero">
+    <span class="kicker">2026년 12월 기준 · 한파 온수매트 전기세 비교</span>
+    <h1>온수매트 본체는 3배 차이, 한 달 전기세 차이는 6,240원</h1>
+    <p class="lead">퀸 사이즈 온수매트 3종을 비교하면 <strong>본체 가격은 119,000원 vs 358,000원으로 3배</strong> 벌어지지만,
+      정격 소비전력은 가장 비싼 <strong>나비엔이 350W로 가장 낮고</strong>, 가장 높은 일월(480W)과도 하루 8시간·200원/kWh 기준
+      한 달 최대 <strong>6,240원</strong> 차이뿐입니다.</p>
+    <p class="meta">가격은 2026-12-20 쿠팡 오픈 API 조회 기준이며 쿠폰·와우할인에 따라 달라질 수 있습니다. 결제 전 판매 페이지를 다시 확인하세요.</p>
+  </header>
+
+  <h2><span class="num">01</span> 먼저, 계산 기준부터</h2>
+  <p class="sub"><strong>정격 소비전력(kW) × 하루 8시간 × 200원/kWh × 30일</strong>을 보일러가 쉬지 않고 돌았을 때의 한 달 <strong>최대 전기세</strong>로 계산했습니다.</p>
+  <div class="billbox">
+    <b>최대 전기세(정격 100% 연속 가동 상한선) = 정격W ÷ 1000 × 8h × 200원 × 30일</b><br>
+    350W (나비엔 EMW520-QS) → 84.0kWh/월 → <b>560원/박 · 최대 16,800원/월</b><br>
+    400W (보튼 BT-2511) → 96.0kWh/월 → <b>640원/박 · 최대 19,200원/월</b><br>
+    480W (일월 품안애 612D) → 115.2kWh/월 → <b>768원/박 · 최대 23,040원/월</b>
+  </div>
+  <div class="assume">
+    <b>실제 전기세는 이보다 낮게 나옵니다</b> — 온수매트는 목표 수온에 도달하면 보일러 가열을 멈추고 순환·유지 위주로 작동하므로, 실제 청구액은 정격 100% 연속 기준보다 훨씬 낮습니다. 같은 조건의 모델 간 상대 비교용으로 참고하세요.
+  </div>
+
+  <h2><span class="num">02</span> 세 가지 선택</h2>
+
+  <article class="card pick">
+    <div class="top">
+      <h3>A안 — 경동나비엔 숙면매트 슬림 (EMW520-QS · 퀸)</h3>
+      <span class="badge best">최저 소비전력 350W</span>
+    </div>
+    <div class="price">358,000원 <small>2026-12-20 쿠팡 기준 · 로켓배송</small></div>
+    <div class="billrow">
+      <div class="billcell">
+        <div class="lab">하룻밤 8시간 (최대)</div>
+        <div class="val">560원</div>
+        <div class="mon">2.80 kWh/일</div>
+      </div>
+      <div class="billcell">
+        <div class="lab">한 달 30일 (최대)</div>
+        <div class="val">16,800원</div>
+        <div class="mon">84.0 kWh/월</div>
+      </div>
+    </div>
+    <dl class="spec">
+      <dt>소비전력</dt><dd>정격 350W (3종 중 최저)</dd>
+      <dt>크기·방식</dt><dd>퀸 145×195cm · BLDC 모터순환식</dd>
+      <dt>물탱크·온도</dt><dd>700ml · 28~45℃ (0.5℃ 단위)</dd>
+      <dt>특징</dt><dd>EMF 인증 · 분리난방 · 자동배수 · 드럼세탁</dd>
+    </dl>
+    <ul class="pros">
+      <li>세 모델 중 소비전력이 350W로 가장 낮아 장기 사용 시 유리</li>
+      <li>0.5℃ 정밀 온도 조절, 누수·동파·과열 감지 등 안전 기능 탄탄</li>
+    </ul>
+    <ul class="cons">
+      <li>본체 가격이 35만 원대로 초기 비용 부담이 가장 큼</li>
+    </ul>
+    <a class="cta" href="https://link.coupang.com/a/jDgjP0NiF2" target="_blank" rel="noopener noreferrer sponsored">쿠팡에서 나비엔 최저가 확인</a>
+  </article>
+
+  <article class="card">
+    <div class="top">
+      <h3>B안 — 보튼 프리미엄 슬림형 워셔블 (BT-2511 · 퀸)</h3>
+      <span class="badge">최저가 · 워셔블</span>
+    </div>
+    <div class="price">119,000원 <small>2026-12-20 쿠팡 기준 · 로켓배송</small></div>
+    <div class="billrow">
+      <div class="billcell">
+        <div class="lab">하룻밤 8시간 (최대)</div>
+        <div class="val">640원</div>
+        <div class="mon">3.20 kWh/일</div>
+      </div>
+      <div class="billcell">
+        <div class="lab">한 달 30일 (최대)</div>
+        <div class="val">19,200원</div>
+        <div class="mon">96.0 kWh/월</div>
+      </div>
+    </div>
+    <dl class="spec">
+      <dt>소비전력</dt><dd>정격 400W</dd>
+      <dt>크기·물통</dt><dd>퀸 150×200cm · 물통 450ml</dd>
+      <dt>온도·타이머</dt><dd>25~65℃ · 1~15시간 타이머</dd>
+      <dt>세탁</dt><dd>호스 마개 닫고 세탁망·울 코스 단독세탁 (그늘 자연건조)</dd>
+    </dl>
+    <ul class="pros">
+      <li>11만 원대로 초기 구매 비용 부담이 가장 적음</li>
+      <li>나비엔 대비 월 최대 전기세 차이 2,400원 수준</li>
+    </ul>
+    <ul class="cons">
+      <li>좌우 분리난방 여부 등 세부 옵션은 판매 페이지에서 재확인 필요</li>
+    </ul>
+    <a class="cta" href="https://link.coupang.com/a/jDgjP7l7td" target="_blank" rel="noopener noreferrer sponsored">쿠팡에서 보튼 최저가 확인</a>
+  </article>
+
+  <article class="card">
+    <div class="top">
+      <h3>C안 — 일월 품안애 온수매트 (612D · 더블/퀸)</h3>
+      <span class="badge">좌우분리 · 국산</span>
+    </div>
+    <div class="price">136,000원 <small>2026-12-20 쿠팡 기준 · 로켓배송</small></div>
+    <div class="billrow">
+      <div class="billcell">
+        <div class="lab">하룻밤 8시간 (최대)</div>
+        <div class="val">768원</div>
+        <div class="mon">3.84 kWh/일</div>
+      </div>
+      <div class="billcell">
+        <div class="lab">한 달 30일 (최대)</div>
+        <div class="val">23,040원</div>
+        <div class="mon">115.2 kWh/월</div>
+      </div>
+    </div>
+    <dl class="spec">
+      <dt>소비전력</dt><dd>정격 480W (퀸 기준)</dd>
+      <dt>크기·방식</dt><dd>퀸 150×200cm · 좌우 분리난방</dd>
+      <dt>방수·인증</dt><dd>방수 가능 · EMF 인증</dd>
+      <dt>A/S</dt><dd>무상 AS 2년 (제조: 대한민국 일월)</dd>
+    </dl>
+    <ul class="pros">
+      <li>13만 원대에 좌우 분리난방 + 무상 AS 2년</li>
+      <li>혼자 쓸 때 한쪽만 켜면 실제 전력 사용량 절감 가능</li>
+    </ul>
+    <ul class="cons">
+      <li>정격 480W로 세 모델 중 최대 소비전력이 가장 높음</li>
+    </ul>
+    <a class="cta" href="https://link.coupang.com/a/jDgjQdE5OS" target="_blank" rel="noopener noreferrer sponsored">쿠팡에서 일월 최저가 확인</a>
+  </article>
+
+  <h2><span class="num">03</span> 한눈에 비교표</h2>
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr>
+          <th>항목</th>
+          <th>A 나비엔 EMW520-QS</th>
+          <th>B 보튼 BT-2511</th>
+          <th>C 일월 품안애 612D</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><th>본체 가격</th><td>358,000원</td><td>119,000원</td><td>136,000원</td></tr>
+        <tr><th>크기</th><td>145×195cm (퀸)</td><td>150×200cm (퀸)</td><td>150×200cm (퀸)</td></tr>
+        <tr><th>정격 소비전력</th><td><strong>350W</strong></td><td>400W</td><td>480W</td></tr>
+        <tr><th>하룻밤 (8h 최대)</th><td>560원</td><td>640원</td><td>768원</td></tr>
+        <tr><th>한 달 (30일 최대)</th><td><strong>16,800원</strong></td><td>19,200원</td><td>23,040원</td></tr>
+        <tr><th>세탁/관리</th><td>커버분리·드럼세탁</td><td>워셔블(세탁망)</td><td>방수(물티슈 관리)</td></tr>
+        <tr><th>보일러/AS</th><td>BLDC·자동배수</td><td>소음 30dB 이하</td><td>무상 AS 2년</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="navback"><a href="../">← 생활가전·제품 비교 가이드 전체 목록으로 돌아가기</a></p>
+
+  <footer>
+    <div class="footer-disclosure">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+    <p>가격·재고는 2026년 12월 20일 쿠팡 오픈 API 기준이며, 정격 소비전력은 각 모델 판매 상세·KC 인증 표기(EMW520-QS 350W / BT-2511 400W / 온수612D 480W) 기준입니다. 전기료는 누진 2단계 수준(200원/kWh)을 적용한 단순 비교 추정치입니다.</p>
+  </footer>
+</div>
+</body>
+</html>
