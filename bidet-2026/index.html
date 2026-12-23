@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>비데 전기세 비교 2026 — 대림바스 DDS-S1350A vs 노비타 BD-N330T vs 대림바스 DDS-S550R</title>
+<meta name="description" content="영하 12도 한파 대비 1등급 방수·온수비데 3종(대림바스 DDS-S1350A · 노비타 BD-N330T · 대림바스 DDS-S550R)의 한국에너지공단 실측 1시간 소비전력량과 한 달 전기세를 비교했습니다. 2026-12-24 쿠팡 기준." />
+<meta name="robots" content="index,follow" />
+<style>
+  :root{
+    --bg:#ffffff;--soft:#f7f8fa;--text:#16181d;--muted:#6b7280;--line:#e5e7eb;
+    --brand:#ea580c;--brand-soft:#fff7ed;--warn:#b45309;--warn-bg:#fffbeb;
+    --ok:#15803d;--ok-bg:#f0fdf4;--radius:14px;
+  }
+  *{box-sizing:border-box;-webkit-text-size-adjust:100%}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;font-size:17px;line-height:1.65;letter-spacing:-.01em}
+  a{color:var(--brand)}
+  .wrap{max-width:760px;margin:0 auto;padding:0 18px 56px}
+  .disclosure{position:sticky;top:0;z-index:20;background:var(--warn-bg);color:#7c2d12;border-bottom:1px solid #fde68a;font-size:13.5px;font-weight:600;padding:9px 18px;text-align:center}
+  header.hero{padding:26px 0 8px}
+  .kicker{display:inline-block;font-size:12.5px;font-weight:700;color:var(--brand);background:var(--brand-soft);padding:4px 10px;border-radius:999px;letter-spacing:0}
+  h1{font-size:1.55rem;line-height:1.32;margin:12px 0 8px;letter-spacing:-.03em}
+  .lead{margin:0;color:#374151;font-size:1rem}
+  .meta{margin-top:12px;color:var(--muted);font-size:13.5px}
+  h2{font-size:1.12rem;margin:34px 0 6px;letter-spacing:-.02em}
+  h2 .num{color:var(--brand)}
+  .sub{color:var(--muted);font-size:14.5px;margin:0 0 14px}
+  .billbox{background:var(--soft);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;font-size:15px;margin-bottom:14px}
+  .billbox b{color:#111827}
+  .card{border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:14px;background:#fff}
+  .card.pick{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+  .card .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+  .badge{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--soft);color:#374151;white-space:nowrap}
+  .badge.best{background:var(--brand);color:#fff}
+  .card h3{margin:0;font-size:1.02rem;line-height:1.4}
+  .price{font-size:1.22rem;font-weight:800;margin:10px 0 2px;letter-spacing:-.02em}
+  .price small{font-size:13px;font-weight:600;color:var(--muted);margin-left:6px}
+  dl.spec{display:grid;grid-template-columns:96px 1fr;gap:6px 10px;margin:12px 0 0;font-size:14.5px}
+  dl.spec dt{color:var(--muted);font-weight:600}
+  dl.spec dd{margin:0}
+  .billrow{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+  .billcell{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--soft)}
+  .billcell .lab{font-size:12.5px;color:var(--muted);font-weight:600}
+  .billcell .val{font-size:1.12rem;font-weight:800;letter-spacing:-.02em}
+  .billcell .mon{font-size:12.5px;color:var(--muted)}
+  .pros{margin:12px 0 0;padding:0;list-style:none;font-size:14.5px}
+  .pros li{padding-left:20px;position:relative;margin-bottom:4px}
+  .pros li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
+  .cons{margin:8px 0 0;padding:0;list-style:none;font-size:14.5px;color:#4b5563}
+  .cons li{padding-left:20px;position:relative;margin-bottom:4px}
+  .cons li::before{content:"−";position:absolute;left:0;color:var(--muted);font-weight:800}
+  .cta{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:50px;margin-top:14px;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;font-size:16px;border-radius:11px}
+  .cta:active{transform:translateY(1px)}
+  .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);-webkit-overflow-scrolling:touch}
+  table{border-collapse:collapse;width:100%;min-width:600px;font-size:14.5px}
+  th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  thead th{background:var(--soft);font-size:13px;position:sticky;top:0}
+  tbody th{font-weight:600;color:#374151;background:#fff;position:sticky;left:0;min-width:108px}
+  tr:last-child th,tr:last-child td{border-bottom:none}
+  .assume{background:var(--warn-bg);border:1px solid #fde68a;border-radius:var(--radius);padding:14px 16px;font-size:14.5px;color:#7c2d12}
+  footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+  .footer-disclosure{background:var(--warn-bg);border:1px solid #fde68a;border-radius:10px;padding:11px 13px;color:#7c2d12;font-weight:600;font-size:13.5px;margin-bottom:14px}
+  .navback{margin-top:20px;font-size:14.5px}
+  @media (min-width:640px){h1{font-size:1.9rem}}
+</style>
+</head>
+<body>
+
+<div class="disclosure">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+
+<div class="wrap">
+  <header class="hero">
+    <span class="kicker">2026년 12월 기준 · 영하 -12℃ 한파 대비 1등급 비데 전기세 비교</span>
+    <h1>1,450W 비데 24시간 켜두면 전기세 폭탄? 한 달 2,500원!</h1>
+    <p class="lead">라벨에 적힌 <strong>정격 소비전력 1,450W</strong>는 온수 히터가 작동하는 순간 최대치일 뿐, 계속 먹는 전력이 아닙니다.
+      2026년 1월부터 비데가 의무 표시 대상이 된 <strong>한국에너지공단 실측 시험</strong> 결과, 세 모델 모두 <strong>1시간 평균 18.7~23.9Wh</strong>만 씁니다.
+      공단 표기 연간 비용 기준 한 달 <strong>2,167원 ~ 2,833원</strong>(200원/kWh 환산 <strong>2,723원 ~ 3,490원</strong>)이며, 3종 차이는 고작 <strong>월 667원</strong>입니다.</p>
+    <p class="meta">가격은 2026-12-24 쿠팡 오픈 API 조회 기준이며 쿠폰·할인에 따라 달라질 수 있습니다. 결제 전 판매 페이지를 다시 확인하세요.</p>
+  </header>
+
+  <h2><span class="num">01</span> 먼저, 계산 기준부터</h2>
+  <p class="sub"><strong>한국에너지공단 효율관리제도 신고 1시간 소비전력량(Wh)</strong> 기준 + <strong>200원/kWh 환산</strong> 병기.</p>
+  <div class="billbox">
+    <b>대림바스 DDS-S1350A (18.7Wh/h · 연 163.4kWh)</b><br>
+    → 공단 연 <b>26,000원 (월 2,167원)</b> · 200원/kWh 기준 <b>월 2,723원</b><br><br>
+    <b>노비타 BD-N330T (21.5Wh/h · 연 188.3kWh)</b><br>
+    → 공단 연 <b>30,000원 (월 2,500원)</b> · 200원/kWh 기준 <b>월 3,138원</b><br><br>
+    <b>대림바스 DDS-S550R (23.9Wh/h · 연 약 209.4kWh)</b><br>
+    → 공단 연 <b>34,000원 (월 2,833원)</b> · 200원/kWh 기준 <b>월 3,490원</b>
+  </div>
+  <div class="assume">
+    <b>참고</b> — 공단 연간에너지비용은 표준 사용 조건(약 160원/kWh 단가) 신고값입니다. 주택용 200원/kWh 기준 월 환산액도 함께 표기했으며, 누진 구간과 가족 수·변좌 온도 설정에 따라 실제 요금은 달라질 수 있습니다.
+  </div>
+
+  <h2><span class="num">02</span> 세 가지 선택</h2>
+
+  <article class="card pick">
+    <div class="top">
+      <h3>A안 — 대림바스 스마트 방수 비데 (DDS-S1350A)</h3>
+      <span class="badge best">최저 전기세 · 18.7Wh/h</span>
+    </div>
+    <p class="price">155,880원 <small>무료배송 · 2026-12-24 쿠팡 기준</small></p>
+    <dl class="spec">
+      <dt>에너지등급</dt><dd><strong>1등급</strong> (연속온수식 · 18.7Wh/h · 연 163.4kWh)</dd>
+      <dt>정격 소비전력</dt><dd><strong>670W</strong> (공단 연간에너지비용 26,000원)</dd>
+      <dt>방수·위생</dt><dd>패널 IPX7 / 본체 IPX4 · 노필터 · 스테인리스 노즐 자동세척</dd>
+      <dt>편의·기능</dt><dd>세정+건조 · 온열변좌 · 절전기능 · 간편탈착 · 앞뒤 51cm</dd>
+    </dl>
+    <div class="billrow">
+      <div class="billcell">
+        <div class="lab">공단 기준 월 요금</div>
+        <div class="val">약 2,167원</div>
+        <div class="mon">연 26,000원 신고</div>
+      </div>
+      <div class="billcell">
+        <div class="lab">200원/kWh 환산</div>
+        <div class="val">약 2,723원</div>
+        <div class="mon">월 약 13.6kWh</div>
+      </div>
+    </div>
+    <ul class="pros">
+      <li>3종 중 가장 낮은 1시간 소비전력량(18.7Wh) 및 최저 전기세</li>
+      <li>필터리스(노필터) 구조로 별도 필터 교체 유지비 절감</li>
+    </ul>
+    <ul class="cons">
+      <li>설치비 별도(고객직접설치 기준) · 본체 옆 조작부</li>
+    </ul>
+    <a class="cta" href="https://link.coupang.com/a/jI8Fa1PzOK" target="_blank" rel="nofollow sponsored noopener">쿠팡에서 대림바스 DDS-S1350A 가격 보기 →</a>
+  </article>
+
+  <article class="card">
+    <div class="top">
+      <h3>B안 — 노비타 콤펙트 비데 (BD-N330T)</h3>
+      <span class="badge">최저가 · 1등급 하이브리드</span>
+    </div>
+    <p class="price">149,000원 <small>무료배송 · 2026-12-24 쿠팡 기준</small></p>
+    <dl class="spec">
+      <dt>에너지등급</dt><dd><strong>1등급</strong> (하이브리드 연속온수 · 21.5Wh/h · 연 188.3kWh)</dd>
+      <dt>정격 소비전력</dt><dd><strong>1,450W</strong> (히터 최대치 · 공단 연간에너지비용 30,000원)</dd>
+      <dt>방수·위생</dt><dd>IPX4 방수 · 스테인리스 노즐 자동세척 · 공기방울 세정</dd>
+      <dt>편의·크기</dt><dd>건조 기능 · 쾌변·무브 · 착좌센서 · 448 × 530 × 129mm</dd>
+    </dl>
+    <div class="billrow">
+      <div class="billcell">
+        <div class="lab">공단 기준 월 요금</div>
+        <div class="val">약 2,500원</div>
+        <div class="mon">연 30,000원 신고</div>
+      </div>
+      <div class="billcell">
+        <div class="lab">200원/kWh 환산</div>
+        <div class="val">약 3,138원</div>
+        <div class="mon">월 약 15.7kWh</div>
+      </div>
+    </div>
+    <ul class="pros">
+      <li>3종 중 가장 저렴한 14만 원대 입문가</li>
+      <li>정격 1,450W지만 실제 평균 소비는 월 2,500원(공단 기준)</li>
+    </ul>
+    <ul class="cons">
+      <li>노즐 살균 기능 미포함(물세척) · 고객직접설치</li>
+    </ul>
+    <a class="cta" href="https://link.coupang.com/a/jI8Fa9n89J" target="_blank" rel="nofollow sponsored noopener">쿠팡에서 노비타 BD-N330T 가격 보기 →</a>
+  </article>
+
+  <article class="card">
+    <div class="top">
+      <h3>C안 — 대림바스 AI 밀착핏 방수 비데 (DDS-S550R)</h3>
+      <span class="badge">26년형 · 무선 리모컨 · AI온도</span>
+    </div>
+    <p class="price">209,000원 <small>2026-12-24 쿠팡 기준</small></p>
+    <dl class="spec">
+      <dt>에너지등급</dt><dd><strong>1등급</strong> (순간온수식 · 23.9Wh/h)</dd>
+      <dt>정격 소비전력</dt><dd><strong>1,250W</strong> (공단 연간에너지비용 34,000원)</dd>
+      <dt>방수·위생</dt><dd>IPX5 생활방수 · 노필터 · 풀스테인리스 노즐 자동세척</dd>
+      <dt>편의·크기</dt><dd>무선 리모컨 · AI 자동온도 · 건조 · 402 × 537 × 154mm</dd>
+    </dl>
+    <div class="billrow">
+      <div class="billcell">
+        <div class="lab">공단 기준 월 요금</div>
+        <div class="val">약 2,833원</div>
+        <div class="mon">연 34,000원 신고</div>
+      </div>
+      <div class="billcell">
+        <div class="lab">200원/kWh 환산</div>
+        <div class="val">약 3,490원</div>
+        <div class="mon">월 약 17.5kWh</div>
+      </div>
+    </div>
+    <ul class="pros">
+      <li>무선 리모컨·슬림형 디자인으로 좁은 욕실 편의성 ↑</li>
+      <li>26년형 AI 자동온도 조절 + IPX5 방수 · 노필터</li>
+    </ul>
+    <ul class="cons">
+      <li>3종 중 구매가가 가장 높음(209,000원) · 설치비 별도</li>
+    </ul>
+    <a class="cta" href="https://link.coupang.com/a/jI8FbeVaBo" target="_blank" rel="nofollow sponsored noopener">쿠팡에서 대림바스 DDS-S550R 가격 보기 →</a>
+  </article>
+
+  <h2><span class="num">03</span> 한눈에 비교표</h2>
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr>
+          <th>항목</th>
+          <th>대림바스 DDS-S1350A</th>
+          <th>노비타 BD-N330T</th>
+          <th>대림바스 DDS-S550R</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><th>쿠팡 판매가</th><td>155,880원</td><td><strong>149,000원</strong></td><td>209,000원</td></tr>
+        <tr><th>에너지효율</th><td><strong>1등급 (연속온수)</strong></td><td>1등급 (하이브리드)</td><td>1등급 (순간온수)</td></tr>
+        <tr><th>정격 소비전력</th><td><strong>670W</strong></td><td>1,450W</td><td>1,250W</td></tr>
+        <tr><th>1시간 소비전력량</th><td><strong>18.7Wh</strong></td><td>21.5Wh</td><td>23.9Wh</td></tr>
+        <tr><th>공단 연간 비용</th><td><strong>26,000원</strong></td><td>30,000원</td><td>34,000원</td></tr>
+        <tr><th>월 요금 (200원/kWh)</th><td><strong>약 2,723원</strong></td><td>약 3,138원</td><td>약 3,490원</td></tr>
+        <tr><th>조작·방수</th><td>본체 옆 · IPX7(패널)</td><td>본체 옆 · IPX4</td><td><strong>무선리모컨 · IPX5</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2><span class="num">04</span> 3줄 요약</h2>
+  <div class="billbox">
+    1. <strong>최저 전기세·노필터</strong> → 대림바스 DDS-S1350A (155,880원 · 18.7Wh/h · 월 2,167원)<br>
+    2. <strong>최저가 입문·가성비</strong> → 노비타 BD-N330T (149,000원 · 21.5Wh/h · 월 2,500원)<br>
+    3. <strong>무선리모컨·AI온도</strong> → 대림바스 DDS-S550R (209,000원 · 23.9Wh/h · 월 2,833원)
+  </div>
+
+  <footer>
+    <div class="footer-disclosure">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+    <p>가격·스펙 확인일: 2026-12-24 · 소비전력량 및 연간 에너지비용은 한국에너지공단 효율관리제도 신고 자료 기준이며, 200원/kWh 환산액은 주택용 가정치입니다.</p>
+    <p class="navback"><a href="../">← 가전 비교표 모음으로 돌아가기</a></p>
+  </footer>
+</div>
+</body>
+</html>
