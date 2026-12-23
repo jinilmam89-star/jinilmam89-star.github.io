@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>욕실 온풍기 전기세 비교 2026 — 르젠 2,000W vs 대우 1,500W vs 한일 1,200W</title>
+<meta name="description" content="크리스마스 영하 12도 한파 대비 욕실 벽걸이 온풍기 3종(르젠 LZH-B12S-P 2,000W · 대우 DEH-K250B 1,500W · 한일전기 HBH-S1200B 1,200W)의 하루 20분×30일 전기세를 비교했습니다. 2026-12-23 쿠팡 기준." />
+<meta name="robots" content="index,follow" />
+<style>
+  :root{
+    --bg:#ffffff;--soft:#f7f8fa;--text:#16181d;--muted:#6b7280;--line:#e5e7eb;
+    --brand:#ea580c;--brand-soft:#fff7ed;--warn:#b45309;--warn-bg:#fffbeb;
+    --ok:#15803d;--ok-bg:#f0fdf4;--radius:14px;
+  }
+  *{box-sizing:border-box;-webkit-text-size-adjust:100%}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;font-size:17px;line-height:1.65;letter-spacing:-.01em}
+  a{color:var(--brand)}
+  .wrap{max-width:760px;margin:0 auto;padding:0 18px 56px}
+  .disclosure{position:sticky;top:0;z-index:20;background:var(--warn-bg);color:#7c2d12;border-bottom:1px solid #fde68a;font-size:13.5px;font-weight:600;padding:9px 18px;text-align:center}
+  header.hero{padding:26px 0 8px}
+  .kicker{display:inline-block;font-size:12.5px;font-weight:700;color:var(--brand);background:var(--brand-soft);padding:4px 10px;border-radius:999px;letter-spacing:0}
+  h1{font-size:1.55rem;line-height:1.32;margin:12px 0 8px;letter-spacing:-.03em}
+  .lead{margin:0;color:#374151;font-size:1rem}
+  .meta{margin-top:12px;color:var(--muted);font-size:13.5px}
+  h2{font-size:1.12rem;margin:34px 0 6px;letter-spacing:-.02em}
+  h2 .num{color:var(--brand)}
+  .sub{color:var(--muted);font-size:14.5px;margin:0 0 14px}
+  .billbox{background:var(--soft);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;font-size:15px;margin-bottom:14px}
+  .billbox b{color:#111827}
+  .card{border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:14px;background:#fff}
+  .card.pick{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+  .card .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+  .badge{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--soft);color:#374151;white-space:nowrap}
+  .badge.best{background:var(--brand);color:#fff}
+  .card h3{margin:0;font-size:1.02rem;line-height:1.4}
+  .price{font-size:1.22rem;font-weight:800;margin:10px 0 2px;letter-spacing:-.02em}
+  .price small{font-size:13px;font-weight:600;color:var(--muted);margin-left:6px}
+  dl.spec{display:grid;grid-template-columns:88px 1fr;gap:6px 10px;margin:12px 0 0;font-size:14.5px}
+  dl.spec dt{color:var(--muted);font-weight:600}
+  dl.spec dd{margin:0}
+  .billrow{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+  .billcell{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--soft)}
+  .billcell .lab{font-size:12.5px;color:var(--muted);font-weight:600}
+  .billcell .val{font-size:1.12rem;font-weight:800;letter-spacing:-.02em}
+  .billcell .mon{font-size:12.5px;color:var(--muted)}
+  .pros{margin:12px 0 0;padding:0;list-style:none;font-size:14.5px}
+  .pros li{padding-left:20px;position:relative;margin-bottom:4px}
+  .pros li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
+  .cons{margin:8px 0 0;padding:0;list-style:none;font-size:14.5px;color:#4b5563}
+  .cons li{padding-left:20px;position:relative;margin-bottom:4px}
+  .cons li::before{content:"−";position:absolute;left:0;color:var(--muted);font-weight:800}
+  .cta{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:50px;margin-top:14px;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;font-size:16px;border-radius:11px}
+  .cta:active{transform:translateY(1px)}
+  .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);-webkit-overflow-scrolling:touch}
+  table{border-collapse:collapse;width:100%;min-width:600px;font-size:14.5px}
+  th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  thead th{background:var(--soft);font-size:13px;position:sticky;top:0}
+  tbody th{font-weight:600;color:#374151;background:#fff;position:sticky;left:0;min-width:96px}
+  tr:last-child th,tr:last-child td{border-bottom:none}
+  .assume{background:var(--warn-bg);border:1px solid #fde68a;border-radius:var(--radius);padding:14px 16px;font-size:14.5px;color:#7c2d12}
+  footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+  .footer-disclosure{background:var(--warn-bg);border:1px solid #fde68a;border-radius:10px;padding:11px 13px;color:#7c2d12;font-weight:600;font-size:13.5px;margin-bottom:14px}
+  .navback{margin-top:20px;font-size:14.5px}
+  @media (min-width:640px){h1{font-size:1.9rem}}
+</style>
+</head>
+<body>
+
+<div class="disclosure">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+
+<div class="wrap">
+  <header class="hero">
+    <span class="kicker">2026년 12월 기준 · 영하 -12℃ 한파 대비 욕실 온풍기 전기세 비교</span>
+    <h1>욕실 온풍기 2,000W, 하루 20분이면 월 4,000원!</h1>
+    <p class="lead">크리스마스 영하 12도 한파 예고, 아침 샤워가 두려운 계절입니다.
+      2,000W 고출력이라 전기세 폭탄 걱정되시죠? <strong>샤워 전후 하루 20분</strong>만 켜면
+      한일(1,200W) <strong>2,400원</strong>, 대우(1,500W) <strong>3,000원</strong>, 르젠(2,000W) <strong>4,000원</strong>입니다.
+      본체 가격은 <strong>5.8배 차이</strong>지만, 한 달 전기세 차이는 <strong>고작 1,600원</strong>뿐입니다.</p>
+    <p class="meta">가격은 2026-12-23 쿠팡 오픈 API 조회 기준이며 쿠폰·할인에 따라 달라질 수 있습니다. 결제 전 판매 페이지를 다시 확인하세요.</p>
+  </header>
+
+  <h2><span class="num">01</span> 먼저, 계산 기준부터</h2>
+  <p class="sub"><strong>정격 소비전력(kW) × 하루 20분(1/3시간) × 30일(총 10시간) × 200원/kWh</strong> 기준.</p>
+  <div class="billbox">
+    <b>월 전기세 = 정격W ÷ 1000 × (20/60)h × 30일 × 200원</b><br>
+    2,000W (르젠 LZH-B12S-P) → <b>133원/일 · 월 4,000원</b> (20.0kWh)<br>
+    1,500W (대우 DEH-K250B) → <b>100원/일 · 월 3,000원</b> (15.0kWh)<br>
+    1,200W (한일 HBH-S1200B) → <b>80원/일 · 월 2,400원</b> (12.0kWh)
+  </div>
+  <div class="assume">
+    <b>주의</b> — 샤워할 때 짧게 켜는 용도입니다. 만약 2,000W 모델을 <b>하루 4시간씩</b> 켜두면 한 달 <b>48,000원</b>(240kWh)까지 올라가니 꼭 타이머나 사용 후 전원 OFF를 지켜 주세요.
+  </div>
+
+  <h2><span class="num">02</span> 세 가지 선택</h2>
+
+  <article class="card pick">
+    <div class="top">
+      <h3>A안 — 르젠 PTC 욕실 벽걸이 전기 온풍기 (LZH-B12S-P)</h3>
+      <span class="badge best">최저가 · 2,000W 순간발열</span>
+    </div>
+    <p class="price">27,290원 <small>로켓배송 · 2026-12-23 쿠팡 기준</small></p>
+    <dl class="spec">
+      <dt>소비전력</dt><dd><strong>2,000W</strong> (한국에너지공단 실측 2,008W)</dd>
+      <dt>조작·기능</dt><dd>다이얼 3단 풍량 · PTC 히터 · 수건걸이 · 생활방수</dd>
+      <dt>안전기능</dt><dd>과열방지 · 벽걸이형</dd>
+      <dt>크기</dt><dd>360 × 265 × 150mm</dd>
+    </dl>
+    <div class="billrow">
+      <div class="billcell">
+        <div class="lab">하루 20분 전기세</div>
+        <div class="val">약 133원</div>
+        <div class="mon">0.67kWh/일</div>
+      </div>
+      <div class="billcell">
+        <div class="lab">한 달 (20분 × 30일)</div>
+        <div class="val">4,000원</div>
+        <div class="mon">20.0kWh/월</div>
+      </div>
+    </div>
+    <ul class="pros">
+      <li>2만 원대 압도적 가성비 · 2,000W 고출력으로 빠른 예열</li>
+      <li>한일(159,000원) 대비 본체 131,710원 저렴, 월 전기세 차이는 1,600원</li>
+    </ul>
+    <ul class="cons">
+      <li>리모컨·타이머 미지원(본체 다이얼 조작)</li>
+    </ul>
+    <a class="cta" href="https://link.coupang.com/a/jIeTNpee84" target="_blank" rel="nofollow sponsored noopener">쿠팡에서 르젠 욕실 온풍기 가격 보기 →</a>
+  </article>
+
+  <article class="card">
+    <div class="top">
+      <h3>B안 — 대우 무타공 스마트 욕실 온풍기 (DEH-K250B)</h3>
+      <span class="badge">리모컨 · 무타공 · 1,500W</span>
+    </div>
+    <p class="price">79,000원 <small>로켓배송 · 2026-12-23 쿠팡 기준</small></p>
+    <dl class="spec">
+      <dt>소비전력</dt><dd><strong>1,500W</strong> (한국에너지공단 실측 1,523W)</dd>
+      <dt>설치·편의</dt><dd>무타공 벽걸이+스탠드 겸용 · 리모컨 · 타이머 · 수건걸이</dd>
+      <dt>온도·풍량</dt><dd>15~35℃ 미세·자동 온도조절 · 상하 각도조절 · PTC 히터</dd>
+      <dt>출시</dt><dd>2026년 10월 인증 완료 (27년 신제품 표기)</dd>
+    </dl>
+    <div class="billrow">
+      <div class="billcell">
+        <div class="lab">하루 20분 전기세</div>
+        <div class="val">약 100원</div>
+        <div class="mon">0.50kWh/일</div>
+      </div>
+      <div class="billcell">
+        <div class="lab">한 달 (20분 × 30일)</div>
+        <div class="val">3,000원</div>
+        <div class="mon">15.0kWh/월</div>
+      </div>
+    </div>
+    <ul class="pros">
+      <li>무타공 설치라 전세·월세 타일 구멍 걱정 없음</li>
+      <li>리모컨·타이머 포함으로 젖은 손 조작 부담 ↓</li>
+    </ul>
+    <ul class="cons">
+      <li>르젠 대비 초기 구매가 약 5.2만 원 높음</li>
+    </ul>
+    <a class="cta" href="https://link.coupang.com/a/jIeTNuSaWG" target="_blank" rel="nofollow sponsored noopener">쿠팡에서 대우 무타공 욕실 온풍기 가격 보기 →</a>
+  </article>
+
+  <article class="card">
+    <div class="top">
+      <h3>C안 — 한일전기 무타공 THE슬림 방수 욕실 온풍기 (HBH-S1200B)</h3>
+      <span class="badge">IPX4 방수 · 1,200W 절연PTC</span>
+    </div>
+    <p class="price">159,000원 <small>로켓배송 · 2026-12-23 쿠팡 기준</small></p>
+    <dl class="spec">
+      <dt>소비전력</dt><dd><strong>1,200W</strong> (1단 500W / 2단 800W / 3단 1,200W · 공단 실측 1,224W)</dd>
+      <dt>방수·안전</dt><dd><strong>IPX4 방수 등급</strong> · 알루미늄 밀폐 절연 PTC 발열체</dd>
+      <dt>설치·편의</dt><dd>무타공 벽·유리창 부착 · 리모컨 · 90° 각도조절 · 무드램프 4단</dd>
+      <dt>크기·무게</dt><dd>380 × 118 × 95mm · 약 2.1kg (전원선 1.8m)</dd>
+    </dl>
+    <div class="billrow">
+      <div class="billcell">
+        <div class="lab">하루 20분 전기세</div>
+        <div class="val">약 80원</div>
+        <div class="mon">0.40kWh/일</div>
+      </div>
+      <div class="billcell">
+        <div class="lab">한 달 (20분 × 30일)</div>
+        <div class="val">2,400원</div>
+        <div class="mon">12.0kWh/월</div>
+      </div>
+    </div>
+    <ul class="pros">
+      <li>IPX4 방수·절연 PTC 밀폐 구조로 습기 많은 좁은 욕실 안전성 ↑</li>
+      <li>500W/800W/1,200W 3단 + 단독 송풍(욕실 케어) 모드</li>
+    </ul>
+    <ul class="cons">
+      <li>3종 중 구매가가 가장 높고(159,000원), 출력(1,200W)이 가장 낮음</li>
+    </ul>
+    <a class="cta" href="https://link.coupang.com/a/jIeTNAmoHQ" target="_blank" rel="nofollow sponsored noopener">쿠팡에서 한일 THE슬림 욕실 온풍기 가격 보기 →</a>
+  </article>
+
+  <h2><span class="num">03</span> 한눈에 비교표</h2>
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr>
+          <th>항목</th>
+          <th>르젠 벽걸이 PTC</th>
+          <th>대우 무타공 스마트</th>
+          <th>한일 THE슬림 방수</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><th>모델명</th><td>LZH-B12S-P</td><td>DEH-K250B</td><td>HBH-S1200B</td></tr>
+        <tr><th>쿠팡 판매가</th><td><strong>27,290원</strong></td><td>79,000원</td><td>159,000원</td></tr>
+        <tr><th>정격 소비전력</th><td>2,000W</td><td>1,500W</td><td><strong>1,200W</strong></td></tr>
+        <tr><th>공단 실측 전력</th><td>2,008W</td><td>1,523W</td><td><strong>1,224W</strong></td></tr>
+        <tr><th>리모컨·무타공</th><td>다이얼 / 벽걸이</td><td><strong>리모컨 / 무타공</strong></td><td><strong>리모컨 / 무타공</strong></td></tr>
+        <tr><th>일 전기세 (20분)</th><td>133원</td><td>100원</td><td><strong>80원</strong></td></tr>
+        <tr><th>월 전기세 (30일)</th><td>4,000원</td><td>3,000원</td><td><strong>2,400원</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2><span class="num">04</span> 3줄 요약</h2>
+  <div class="billbox">
+    1. <strong>가성비·빠른 예열</strong> → 르젠 LZH-B12S-P (27,290원 · 2,000W · 월 4,000원)<br>
+    2. <strong>무타공·리모컨 균형</strong> → 대우 DEH-K250B (79,000원 · 1,500W · 월 3,000원)<br>
+    3. <strong>IPX4 방수·최저 전력</strong> → 한일 HBH-S1200B (159,000원 · 1,200W · 월 2,400원)
+  </div>
+
+  <footer>
+    <div class="footer-disclosure">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+    <p>가격·스펙 확인일: 2026-12-23 · 전기요금 단가 가정: 주택용 200원/kWh (누진 구간에 따라 변동). 소비전력은 한국에너지공단 효율관리제도 및 제조사 공식 고시 기준입니다.</p>
+    <p class="navback"><a href="../">← 가전 비교표 모음으로 돌아가기</a></p>
+  </footer>
+</div>
+</body>
+</html>
