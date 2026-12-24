@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 컨벡터 전기히터 3종 전기세 비교 — 홈플래닛·대우·넥스코 | 와트</title>
+<meta name="description" content="2,000W 컨벡터 전기히터 3종(홈플래닛 NDFL1709R·대우 DEH-KP2502R·넥스코 NKH-C2000SW) 한국에너지공단 실측 소비전력과 실제 보조 난방 전기세 비교.">
+<style>
+  :root{--bg:#0e101a;--card:#1a1e2e;--line:#2d344a;--text:#f5f6fb;--soft:#a2aab8;--orange:#ff9a3e;--cyan:#6cd6ff;--violet:#bc9eff;--red:#ff5c5c;--hot:#ffd878}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.55}
+  .wrap{max-width:760px;margin:0 auto;padding:20px 16px 56px}
+  .ad{background:var(--orange);color:#0e101a;font-weight:700;font-size:13px;text-align:center;padding:9px 12px;border-radius:999px;margin-bottom:20px}
+  h1{font-size:26px;line-height:1.3;margin:6px 0 10px}
+  .sub{color:var(--soft);font-size:14px;margin:0 0 18px}
+  .twist{background:rgba(255,92,92,.12);border:1px solid rgba(255,92,92,.5);border-radius:16px;padding:16px;margin-bottom:22px}
+  .twist b{color:var(--hot)}
+  .calc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:22px}
+  .calc label{display:flex;justify-content:space-between;font-size:14px;margin-bottom:8px}
+  input[type=range]{width:100%;accent-color:var(--orange)}
+  .cards{display:grid;gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+  .badge{display:inline-block;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;color:#0e101a;margin-bottom:8px}
+  .a .badge{background:var(--orange)} .b .badge{background:var(--cyan)} .c .badge{background:var(--violet)}
+  .card h2{margin:0 0 6px;font-size:19px}
+  .price{font-size:22px;font-weight:800;margin:0 0 8px}
+  .a .price{color:var(--orange)} .b .price{color:var(--cyan)} .c .price{color:var(--violet)}
+  .meta{font-size:13.5px;color:var(--soft);margin:0 0 10px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 14px}
+  .kv{background:rgba(255,255,255,.04);border-radius:10px;padding:9px 11px;font-size:13px}
+  .kv span{display:block;color:var(--soft);font-size:11.5px}
+  .btn{display:block;text-align:center;text-decoration:none;font-weight:700;padding:12px;border-radius:12px;color:#0e101a;font-size:15px}
+  .a .btn{background:var(--orange)} .b .btn{background:var(--cyan)} .c .btn{background:var(--violet)}
+  table{width:100%;border-collapse:collapse;margin:18px 0;font-size:13.5px;background:var(--card);border-radius:14px;overflow:hidden}
+  th,td{padding:11px 9px;border-bottom:1px solid var(--line);text-align:left}
+  th{color:var(--soft);font-weight:600;font-size:12px}
+  tr:last-child td{border-bottom:none}
+  .note{font-size:12.5px;color:var(--soft);margin-top:24px;border-top:1px solid var(--line);padding-top:14px}
+  a.back{color:var(--soft);font-size:13px;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="ad">유료광고 · 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+  <a class="back" href="../">← 가전 비교표 모음으로 돌아가기</a>
+  <h1>2026 컨벡터 전기히터 3종 전기세 비교</h1>
+  <p class="sub">2,000W 컨벡터 월 17만 원? 한국에너지공단 실측 전력과 실제 보조 난방 기준 전기세를 나란히 비교했습니다. (확인일: 2026-12-24)</p>
+
+  <div class="twist">
+    <strong>반전 체크!</strong> 공단 스티커의 <b>월 173,000~177,000원</b>은 가정용 누진세 포함 하루 8시간 연속 가동 기준입니다. 실제로 <b>하루 2시간만 보조 난방</b>으로 쓰면(200원/kWh 가정) 3종 모두 <b>월 22,572~23,004원</b>, 세 제품 차이는 <b>월 432원</b>뿐입니다.
+  </div>
+
+  <div class="calc">
+    <label for="hrs"><span>하루 사용 시간 조절</span><strong id="hrsOut">2시간 / 일</strong></label>
+    <input id="hrs" type="range" min="1" max="8" step="0.5" value="2">
+    <p class="meta" style="margin:8px 0 0">30일 · 200원/kWh 단순 환산 기준 (누진 구간 진입 시 실제 요금은 더 높을 수 있음)</p>
+  </div>
+
+  <div class="cards">
+    <article class="card a">
+      <span class="badge">A · 최저가 · 가성비</span>
+      <h2>홈플래닛 리모컨 컨벡션 히터 (NDFL1709R)</h2>
+      <p class="price">49,990원</p>
+      <p class="meta">3단 온도조절 · 리모컨 · 타이머 · 이동바퀴 · 벽걸이 겸용 · 생활방수</p>
+      <div class="grid">
+        <div class="kv"><span>공단 실측 전력</span><strong>1,881W (정격 2,000W)</strong></div>
+        <div class="kv"><span>공단 가정용 월간비용</span><strong>173,000원 (일반 51,000원)</strong></div>
+        <div class="kv"><span>예상 월 전기세</span><strong id="estA">22,572원</strong></div>
+        <div class="kv"><span>시간당 요금(200원/kWh)</span><strong>약 376원/h</strong></div>
+      </div>
+      <a class="btn" href="https://link.coupang.com/a/jJTKgJqs20" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 현재 가격 확인 →</a>
+    </article>
+
+    <article class="card b">
+      <span class="badge">B · 2026 신형 · 자동온도</span>
+      <h2>대우 디지털 컨벡션 히터 (DEH-KP2502R)</h2>
+      <p class="price">82,770원</p>
+      <p class="meta">15~32℃ 미세 자동온도 · 2단 · 리모컨 · 타이머 · 이동바퀴 · 생활방수 (2026.10 출시)</p>
+      <div class="grid">
+        <div class="kv"><span>공단 실측 전력</span><strong>1,917W (대기 0.2W)</strong></div>
+        <div class="kv"><span>공단 가정용 월간비용</span><strong>177,000원 (일반 52,000원)</strong></div>
+        <div class="kv"><span>예상 월 전기세</span><strong id="estB">23,004원</strong></div>
+        <div class="kv"><span>시간당 요금(200원/kWh)</span><strong>약 383원/h</strong></div>
+      </div>
+      <a class="btn" href="https://link.coupang.com/a/jJTKgRhooS" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 현재 가격 확인 →</a>
+    </article>
+
+    <article class="card c">
+      <span class="badge">C · 안전 기능 · 버튼잠금</span>
+      <h2>넥스코 컨벡터 전기히터 (NKH-C2000SW)</h2>
+      <p class="price">93,590원</p>
+      <p class="meta">15~32℃ 자동온도 · 16.5㎡(5평) · 버튼잠금 · 전도안전 · 과열방지 · 타이머</p>
+      <div class="grid">
+        <div class="kv"><span>공단 실측 전력</span><strong>1,905W (대기 0.2W)</strong></div>
+        <div class="kv"><span>공단 가정용 월간비용</span><strong>176,000원 (일반 52,000원)</strong></div>
+        <div class="kv"><span>예상 월 전기세</span><strong id="estC">22,860원</strong></div>
+        <div class="kv"><span>시간당 요금(200원/kWh)</span><strong>약 381원/h</strong></div>
+      </div>
+      <a class="btn" href="https://link.coupang.com/a/jJTKgZo9ZY" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 현재 가격 확인 →</a>
+    </article>
+  </div>
+
+  <table>
+    <thead>
+      <tr><th>모델</th><th>쿠팡가</th><th>실측 전력</th><th>공단 월비용</th><th>일 2h 월</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>홈플래닛 NDFL1709R</td><td>49,990원</td><td>1,881W</td><td>173,000원</td><td>22,572원</td></tr>
+      <tr><td>대우 DEH-KP2502R</td><td>82,770원</td><td>1,917W</td><td>177,000원</td><td>23,004원</td></tr>
+      <tr><td>넥스코 NKH-C2000SW</td><td>93,590원</td><td>1,905W</td><td>176,000원</td><td>22,860원</td></tr>
+    </tbody>
+  </table>
+
+  <div class="note">
+    <p>※ 가격·재고는 2026-12-24 쿠팡 기준이며 변동될 수 있습니다. 소비전력·월간에너지비용은 한국에너지공단 효율관리제도(최저소비효율기준만족) 신고 자료 기준입니다.</p>
+    <p>※ 실제 난방 환경에서는 설정 온도에 도달하면 자동 꺼짐·켜짐이 반복되므로 위 단순 연속 가동 계산치보다 전기세가 적게 나올 수 있습니다.</p>
+  </div>
+</div>
+<script>
+const hrs = document.getElementById('hrs');
+const out = document.getElementById('hrsOut');
+const map = [['estA',1881],['estB',1917],['estC',1905]];
+function upd(){
+  const h = parseFloat(hrs.value);
+  out.textContent = (Number.isInteger(h)?h:h.toFixed(1)) + '시간 / 일';
+  for(const [id,w] of map){
+    const won = Math.round((w/1000) * h * 30 * 200);
+    document.getElementById(id).textContent = won.toLocaleString('ko-KR') + '원';
+  }
+}
+hrs.addEventListener('input', upd);
+upd();
+</script>
+</body>
+</html>
