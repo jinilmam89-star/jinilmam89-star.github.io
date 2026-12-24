@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 가습기 방식별 전기세 비교 — 자연기화식·초음파·복합식 | 와트</title>
+<meta name="description" content="필립스 나노클라우드 HU2510/10(11W)·홈플래닛 초음파 4L(18W)·디오프X듀플렉스 THF02 6L 복합식(120W) 소비전력과 한 달 전기세 비교.">
+<style>
+  :root{--bg:#0e101a;--card:#1a1e2e;--line:#2d344a;--text:#f5f6fb;--soft:#a2aab8;--orange:#ff9a3e;--cyan:#6cd6ff;--violet:#bc9eff;--red:#ff5c5c;--hot:#ffd878}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.55}
+  .wrap{max-width:760px;margin:0 auto;padding:20px 16px 56px}
+  .ad{background:var(--orange);color:#0e101a;font-weight:700;font-size:13px;text-align:center;padding:9px 12px;border-radius:999px;margin-bottom:20px}
+  h1{font-size:26px;line-height:1.3;margin:6px 0 10px}
+  .sub{color:var(--soft);font-size:14px;margin:0 0 18px}
+  .twist{background:rgba(255,92,92,.12);border:1px solid rgba(255,92,92,.5);border-radius:16px;padding:16px;margin-bottom:22px}
+  .twist b{color:var(--hot)}
+  .calc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:22px}
+  .calc label{display:flex;justify-content:space-between;font-size:14px;margin-bottom:8px}
+  input[type=range]{width:100%;accent-color:var(--orange)}
+  .cards{display:grid;gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+  .badge{display:inline-block;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;color:#0e101a;margin-bottom:8px}
+  .a .badge{background:var(--cyan)} .b .badge{background:var(--orange)} .c .badge{background:var(--violet)}
+  .card h2{margin:0 0 6px;font-size:19px}
+  .price{font-size:22px;font-weight:800;margin:0 0 8px}
+  .a .price{color:var(--cyan)} .b .price{color:var(--orange)} .c .price{color:var(--violet)}
+  .meta{font-size:13.5px;color:var(--soft);margin:0 0 10px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 14px}
+  .kv{background:rgba(255,255,255,.04);border-radius:10px;padding:9px 11px;font-size:13px}
+  .kv span{display:block;color:var(--soft);font-size:11.5px}
+  .btn{display:block;text-align:center;text-decoration:none;font-weight:700;padding:12px;border-radius:12px;color:#0e101a;font-size:15px}
+  .a .btn{background:var(--cyan)} .b .btn{background:var(--orange)} .c .btn{background:var(--violet)}
+  table{width:100%;border-collapse:collapse;margin:18px 0;font-size:13.5px;background:var(--card);border-radius:14px;overflow:hidden}
+  th,td{padding:11px 9px;border-bottom:1px solid var(--line);text-align:left}
+  th{color:var(--soft);font-weight:600;font-size:12px}
+  tr:last-child td{border-bottom:none}
+  .note{font-size:12.5px;color:var(--soft);margin-top:24px;border-top:1px solid var(--line);padding-top:14px}
+  a.back{color:var(--soft);font-size:13px;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="ad">유료광고 · 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+  <a class="back" href="../">← 가전 비교표 모음으로 돌아가기</a>
+  <h1>2026 가습기 방식별 전기세 비교</h1>
+  <p class="sub">초음파 vs 자연기화식 vs 복합식 3종! 본체 가격과 소비전력, 한 달 전기세를 나란히 비교했습니다. (확인일: 2026-12-25)</p>
+
+  <div class="twist">
+    <strong>반전 체크!</strong> 본체 가격이 4배 비싼 <b>필립스 자연기화식(11W)</b>이 전기세는 가장 쌉니다(하루 8시간 <b>월 528원</b>). <b>복합식(120W, 월 5,760원)</b>과는 무려 <b>11배 차이</b>, 일반 가열식(400W, 월 19,200원)과 비교하면 <b>36배</b> 차이납니다. 단, 초음파·자연기화식은 잦은 물통 세척·필터 관리가 필수입니다.
+  </div>
+
+  <div class="calc">
+    <label for="hrs"><span>하루 사용 시간 조절</span><strong id="hrsOut">8시간 / 일</strong></label>
+    <input id="hrs" type="range" min="2" max="24" step="1" value="8">
+    <p class="meta" style="margin:8px 0 0">30일 · 200원/kWh 단순 환산 기준 (누진 구간 진입 시 실제 요금은 더 높을 수 있음)</p>
+  </div>
+
+  <div class="cards">
+    <article class="card a">
+      <span class="badge">A · 전기세 최저 · 자연기화식</span>
+      <h2>필립스 나노클라우드 2000 (HU2510/10)</h2>
+      <p class="price">99,000원</p>
+      <p class="meta">자연기화식 · 2.0L · 최대 190ml/h · 31㎡ · 저소음 22.5dB · 교체형 필터</p>
+      <div class="grid">
+        <div class="kv"><span>소비전력</span><strong>11W</strong></div>
+        <div class="kv"><span>24시간 가동(30일)</span><strong>월 1,584원</strong></div>
+        <div class="kv"><span>예상 월 전기세</span><strong id="estA">528원</strong></div>
+        <div class="kv"><span>시간당 요금(200원/kWh)</span><strong>약 2.2원/h</strong></div>
+      </div>
+      <a class="btn" href="https://link.coupang.com/a/jKNnbFGiMC" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 현재 가격 확인 →</a>
+    </article>
+
+    <article class="card b">
+      <span class="badge">B · 가성비 최저가 · 초음파</span>
+      <h2>홈플래닛 초음파 가습기 4L (RD210)</h2>
+      <p class="price">23,690원</p>
+      <p class="meta">초음파식 · 4.0L 상부급수 · 최대 300ml/h · 최대 16시간 · 무드등 · 다이얼</p>
+      <div class="grid">
+        <div class="kv"><span>소비전력</span><strong>18W</strong></div>
+        <div class="kv"><span>24시간 가동(30일)</span><strong>월 2,592원</strong></div>
+        <div class="kv"><span>예상 월 전기세</span><strong id="estB">864원</strong></div>
+        <div class="kv"><span>시간당 요금(200원/kWh)</span><strong>약 3.6원/h</strong></div>
+      </div>
+      <a class="btn" href="https://link.coupang.com/a/jKNnbBmwlo" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 현재 가격 확인 →</a>
+    </article>
+
+    <article class="card c">
+      <span class="badge">C · 6L 대용량 · 가열+초음파 복합식</span>
+      <h2>디오프X듀플렉스 복합식 6L (THF02)</h2>
+      <p class="price">49,800원</p>
+      <p class="meta">가열+초음파 복합식 · 6.0L 상부급수 · 최대 500ml/h · 최대 24시간 · 다이얼</p>
+      <div class="grid">
+        <div class="kv"><span>소비전력</span><strong>120W</strong></div>
+        <div class="kv"><span>24시간 가동(30일)</span><strong>월 17,280원</strong></div>
+        <div class="kv"><span>예상 월 전기세</span><strong id="estC">5,760원</strong></div>
+        <div class="kv"><span>시간당 요금(200원/kWh)</span><strong>약 24원/h</strong></div>
+      </div>
+      <a class="btn" href="https://link.coupang.com/a/jKNnbLrq3g" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 현재 가격 확인 →</a>
+    </article>
+  </div>
+
+  <table>
+    <thead>
+      <tr><th>모델</th><th>방식</th><th>쿠팡가</th><th>소비전력</th><th>일 8h/월</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>필립스 HU2510/10</td><td>자연기화식</td><td>99,000원</td><td>11W</td><td>528원</td></tr>
+      <tr><td>홈플래닛 4L</td><td>초음파식</td><td>23,690원</td><td>18W</td><td>864원</td></tr>
+      <tr><td>디오프 THF02 6L</td><td>복합식</td><td>49,800원</td><td>120W</td><td>5,760원</td></tr>
+      <tr><td>참고: 일반 가열식</td><td>가열식</td><td>-</td><td>400W</td><td>19,200원</td></tr>
+    </tbody>
+  </table>
+
+  <div class="note">
+    <p>※ 가격·재고는 2026-12-25 쿠팡 기준이며 변동될 수 있습니다. 소비전력은 판매 페이지·제조사 사양표 표기 기준입니다.</p>
+    <p>※ 400W 가열식 대비 하루 8시간 사용 기준 필립스 자연기화식은 월 18,672원(36배), 홈플래닛 초음파는 월 18,336원 절감됩니다. 단, 가습기 선택 시 전기세뿐 아니라 수조 세척 편의성과 교체 필터 유지비도 함께 고려하세요.</p>
+  </div>
+</div>
+<script>
+const hrs = document.getElementById('hrs');
+const out = document.getElementById('hrsOut');
+const map = [['estA',11],['estB',18],['estC',120]];
+function upd(){
+  const h = parseFloat(hrs.value);
+  out.textContent = (Number.isInteger(h)?h:h.toFixed(1)) + '시간 / 일';
+  for(const [id,w] of map){
+    const won = Math.round((w/1000) * h * 30 * 200);
+    document.getElementById(id).textContent = won.toLocaleString('ko-KR') + '원';
+  }
+}
+hrs.addEventListener('input', upd);
+upd();
+</script>
+</body>
+</html>
