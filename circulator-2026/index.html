@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 겨울 서큘레이터 전기세 비교 — BLDC vs AC 3종 | 와트</title>
+<meta name="description" content="신일 BLDC 써큘레이터(33W)·듀플렉스 DP-24BF(40W)·듀플렉스 스탠드형 DPK-55CF(70W) 소비전력과 한 달 전기세 비교. 영하 12도 한파 난방 공기순환 활용법.">
+<style>
+  :root{--bg:#0e101a;--card:#1a1e2e;--line:#2d344a;--text:#f5f6fb;--soft:#a2aab8;--orange:#ff9a3e;--cyan:#6cd6ff;--violet:#bc9eff;--red:#ff5c5c;--hot:#ffd878}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.55}
+  .wrap{max-width:760px;margin:0 auto;padding:20px 16px 56px}
+  .ad{background:var(--orange);color:#0e101a;font-weight:700;font-size:13px;text-align:center;padding:9px 12px;border-radius:999px;margin-bottom:20px}
+  h1{font-size:26px;line-height:1.3;margin:6px 0 10px}
+  .sub{color:var(--soft);font-size:14px;margin:0 0 18px}
+  .twist{background:rgba(255,92,92,.12);border:1px solid rgba(255,92,92,.5);border-radius:16px;padding:16px;margin-bottom:22px}
+  .twist b{color:var(--hot)}
+  .calc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:22px}
+  .calc label{display:flex;justify-content:space-between;font-size:14px;margin-bottom:8px}
+  input[type=range]{width:100%;accent-color:var(--orange)}
+  .cards{display:grid;gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+  .badge{display:inline-block;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;color:#0e101a;margin-bottom:8px}
+  .a .badge{background:var(--cyan)} .b .badge{background:var(--orange)} .c .badge{background:var(--violet)}
+  .card h2{margin:0 0 6px;font-size:19px}
+  .price{font-size:22px;font-weight:800;margin:0 0 8px}
+  .a .price{color:var(--cyan)} .b .price{color:var(--orange)} .c .price{color:var(--violet)}
+  .meta{font-size:13.5px;color:var(--soft);margin:0 0 10px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 14px}
+  .kv{background:rgba(255,255,255,.04);border-radius:10px;padding:9px 11px;font-size:13px}
+  .kv span{display:block;color:var(--soft);font-size:11.5px}
+  .btn{display:block;text-align:center;text-decoration:none;font-weight:700;padding:12px;border-radius:12px;color:#0e101a;font-size:15px}
+  .a .btn{background:var(--cyan)} .b .btn{background:var(--orange)} .c .btn{background:var(--violet)}
+  table{width:100%;border-collapse:collapse;margin:18px 0;font-size:13.5px;background:var(--card);border-radius:14px;overflow:hidden}
+  th,td{padding:11px 9px;border-bottom:1px solid var(--line);text-align:left}
+  th{color:var(--soft);font-weight:600;font-size:12px}
+  tr:last-child td{border-bottom:none}
+  .note{font-size:12.5px;color:var(--soft);margin-top:24px;border-top:1px solid var(--line);padding-top:14px}
+  a.back{color:var(--soft);font-size:13px;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="ad">유료광고 · 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+  <a class="back" href="../">← 가전 비교표 모음으로 돌아가기</a>
+  <h1>2026 겨울 서큘레이터 전기세 비교</h1>
+  <p class="sub">영하 12℃ 한파에 선풍기(서큘레이터)를? BLDC vs 탁상형 AC vs 스탠드 AC 3종의 본체 가격과 한 달 전기세를 나란히 비교했습니다. (확인일: 2026-12-25)</p>
+
+  <div class="twist">
+    <strong>반전 체크!</strong> 겨울엔 바람이 몸에 직접 닿으면 체감온도가 떨어져 오히려 더 춥습니다. 반드시 <b>천장 방향(위)</b>으로 틀어 천장에 고인 따뜻한 공기를 내려보내야 합니다. 전기세는 하루 8시간 기준 <b>월 1,584원~3,360원</b>으로 부담이 적고, <b>신일 BLDC(9.7만 원)</b>는 최저 유아풍(2W) 기준 <b>월 96원</b> 수준입니다.
+  </div>
+
+  <div class="calc">
+    <label for="hrs"><span>하루 사용 시간 조절</span><strong id="hrsOut">8시간 / 일</strong></label>
+    <input id="hrs" type="range" min="2" max="24" step="1" value="8">
+    <p class="meta" style="margin:8px 0 0">30일 · 200원/kWh 정격 최대 소비전력 기준 (저단·자동 모드 사용 시 실제 요금은 더 낮음)</p>
+  </div>
+
+  <div class="cards">
+    <article class="card a">
+      <span class="badge">A · 저소음·최저 전력 · BLDC</span>
+      <h2>신일 BLDC 써큘레이터 (SIF-SE70SC 계열)</h2>
+      <p class="price">97,000원</p>
+      <p class="meta">BLDC 모터 · 로켓배송 · 최대 33W / 유아풍 최저 2W · 상하좌우 입체회전 · 타이머</p>
+      <div class="grid">
+        <div class="kv"><span>소비전력 (최대)</span><strong>33W (최저 2W)</strong></div>
+        <div class="kv"><span>24시간 가동(30일)</span><strong>월 최대 4,752원</strong></div>
+        <div class="kv"><span>예상 월 전기세</span><strong id="estA">1,584원</strong></div>
+        <div class="kv"><span>시간당 요금(200원/kWh)</span><strong>약 6.6원/h</strong></div>
+      </div>
+      <a class="btn" href="https://link.coupang.com/a/jLyDQFCcqi" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 현재 가격 확인 →</a>
+    </article>
+
+    <article class="card b">
+      <span class="badge">B · 가성비 최저가 · 탁상형 AC</span>
+      <h2>듀플렉스 에어 서큘레이터 (DP-24BF)</h2>
+      <p class="price">19,900원</p>
+      <p class="meta">유선 탁상형 · 로켓배송 · 3단 풍속 · 3엽 날개 · 상하 각도 조절 · 리모컨 미포함</p>
+      <div class="grid">
+        <div class="kv"><span>소비전력</span><strong>40W</strong></div>
+        <div class="kv"><span>24시간 가동(30일)</span><strong>월 5,760원</strong></div>
+        <div class="kv"><span>예상 월 전기세</span><strong id="estB">1,920원</strong></div>
+        <div class="kv"><span>시간당 요금(200원/kWh)</span><strong>약 8.0원/h</strong></div>
+      </div>
+      <a class="btn" href="https://link.coupang.com/a/jLyDQLJzwq" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 현재 가격 확인 →</a>
+    </article>
+
+    <article class="card c">
+      <span class="badge">C · 스탠드형 · AC</span>
+      <h2>듀플렉스 스탠드형 서큘레이터 (DPK-55CF)</h2>
+      <p class="price">35,800원</p>
+      <p class="meta">유선 스탠드형 · 로켓배송 · 3단 풍속 · 22cm 4엽 날개 · 좌우회전 · 높이 조절 · 타이머</p>
+      <div class="grid">
+        <div class="kv"><span>소비전력</span><strong>70W</strong></div>
+        <div class="kv"><span>24시간 가동(30일)</span><strong>월 10,080원</strong></div>
+        <div class="kv"><span>예상 월 전기세</span><strong id="estC">3,360원</strong></div>
+        <div class="kv"><span>시간당 요금(200원/kWh)</span><strong>약 14.0원/h</strong></div>
+      </div>
+      <a class="btn" href="https://link.coupang.com/a/jLyDQQ4KNE" target="_blank" rel="noopener nofollow sponsored">쿠팡에서 현재 가격 확인 →</a>
+    </article>
+  </div>
+
+  <table>
+    <thead>
+      <tr><th>모델</th><th>모터</th><th>쿠팡가</th><th>소비전력</th><th>일 8h/월</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>신일 BLDC</td><td>BLDC</td><td>97,000원</td><td>33W(최저 2W)</td><td>1,584원</td></tr>
+      <tr><td>듀플렉스 DP-24BF</td><td>AC 탁상</td><td>19,900원</td><td>40W</td><td>1,920원</td></tr>
+      <tr><td>듀플렉스 DPK-55CF</td><td>AC 스탠드</td><td>35,800원</td><td>70W</td><td>3,360원</td></tr>
+    </tbody>
+  </table>
+
+  <div class="note">
+    <p>※ 가격·재고는 2026-12-25 쿠팡 기준이며 변동될 수 있습니다. 소비전력은 다나와·판매 페이지·제조사 사양표 표기 기준입니다.</p>
+    <p>※ 본체 가격은 신일 BLDC(97,000원)가 듀플렉스 DP-24BF(19,900원)보다 약 4.9배 비싸지만, 하루 8시간 최대 단수 기준 전기세 차이는 월 336원입니다(70W 스탠드와는 월 1,776원 차이). 밤새 틀 소음 민감·미세 바람 조절이 필요하면 BLDC, 가볍게 천장 순환용으로 쓰려면 탁상형 AC가 유리합니다.</p>
+  </div>
+</div>
+<script>
+const hrs = document.getElementById('hrs');
+const out = document.getElementById('hrsOut');
+const fmt = n => Math.round(n).toLocaleString('ko-KR') + '원';
+function update(){
+  const h = Number(hrs.value);
+  out.textContent = h + '시간 / 일';
+  document.getElementById('estA').textContent = fmt(0.033 * h * 30 * 200);
+  document.getElementById('estB').textContent = fmt(0.040 * h * 30 * 200);
+  document.getElementById('estC').textContent = fmt(0.070 * h * 30 * 200);
+}
+hrs.addEventListener('input', update);
+update();
+</script>
+</body>
+</html>
